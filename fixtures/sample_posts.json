@@ -1,0 +1,4616 @@
+[
+  {
+    "platform": "instagram",
+    "native_id": "ig_off_2024_reg",
+    "post_type": "post",
+    "source_query": "official:tugumudamarathon",
+    "author_handle": "tugumudamarathon",
+    "is_official_post": true,
+    "text": "Pendaftaran Tugu Muda Marathon 2024 resmi dibuka! Ayo amankan slot 5K, 10K, dan 21K sekarang melalui website resmi kami. #TuguMudaMarathon #TMM2024",
+    "published_at": "2024-02-15T09:00:00+07:00",
+    "url": "https://www.instagram.com/p/ig_off_2024_reg/",
+    "likes_count": 1420,
+    "replies_count": 215,
+    "reposts_count": 0,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.95,
+      "discussed_edition": "2024",
+      "discussed_phase": "registration",
+      "stakeholder_role": "organizer_official",
+      "is_sarcastic": false,
+      "language": "id",
+      "english_translation": "Tugu Muda Marathon 2024 registration is officially open! Secure your 5K, 10K, and 21K slot now via our official website.",
+      "is_relevant": true,
+      "aspects": [
+        {
+          "aspect": "registration_website",
+          "sentiment": "positive",
+          "evidence": "Pendaftaran resmi dibuka"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "instagram",
+    "native_id": "ig_off_2024_apology",
+    "post_type": "post",
+    "source_query": "official:tugumudamarathon",
+    "author_handle": "tugumudamarathon",
+    "is_official_post": true,
+    "text": "Kami memohon maaf sebesar-besarnya atas berbagai kendala teknis pada pelaksanaan Tugu Muda Marathon 2024, mulai dari RPC, water station, hingga penunjuk rute. Masukan pelari menjadi evaluasi penuh kami.",
+    "published_at": "2024-05-21T14:00:00+07:00",
+    "url": "https://www.instagram.com/p/ig_off_2024_apology/",
+    "likes_count": 3210,
+    "replies_count": 980,
+    "reposts_count": 0,
+    "demo_meta": {
+      "sentiment": "neutral",
+      "confidence": 0.94,
+      "discussed_edition": "2024",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "organizer_official",
+      "is_sarcastic": false,
+      "language": "id",
+      "english_translation": "We sincerely apologize for the technical issues during Tugu Muda Marathon 2024, from RPC and water stations to route signage. Runner feedback will guide our full evaluation.",
+      "is_relevant": true,
+      "aspects": [
+        {
+          "aspect": "event_management_comms",
+          "sentiment": "neutral",
+          "evidence": "memohon maaf atas kendala"
+        },
+        {
+          "aspect": "hydration_water_stations",
+          "sentiment": "negative",
+          "evidence": "kendala water station"
+        },
+        {
+          "aspect": "route_sterilization",
+          "sentiment": "negative",
+          "evidence": "penunjuk rute"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "instagram",
+    "native_id": "ig_off_2025_raceday",
+    "post_type": "post",
+    "source_query": "official:tugumudamarathon",
+    "author_handle": "tugumudamarathon",
+    "is_official_post": true,
+    "text": "Terima kasih ribuan pelari yang telah meramaikan Tugu Muda Marathon 2025 pagi ini di Kota Semarang! Sampai jumpa di garis finis dengan medali kebanggaan.",
+    "published_at": "2025-04-13T11:30:00+07:00",
+    "url": "https://www.instagram.com/p/ig_off_2025_raceday/",
+    "likes_count": 2890,
+    "replies_count": 340,
+    "reposts_count": 0,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.96,
+      "discussed_edition": "2025",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "organizer_official",
+      "is_sarcastic": false,
+      "language": "id",
+      "english_translation": "Thank you to the thousands of runners who joined Tugu Muda Marathon 2025 this morning in Semarang!",
+      "is_relevant": true,
+      "aspects": [
+        {
+          "aspect": "race_atmosphere",
+          "sentiment": "positive",
+          "evidence": "ribuan pelari meramaikan"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "threads",
+    "native_id": "th_off_2026_fm",
+    "post_type": "post",
+    "source_query": "official:tugumudamarathon",
+    "author_handle": "tugumudamarathon",
+    "is_official_post": true,
+    "text": "Resmi hadir! Tugu Muda Marathon 2026 membuka kategori Full Marathon 42K pada 26 April 2026. Siapkan latihan panjangmu di Semarang!",
+    "published_at": "2025-11-10T10:00:00+07:00",
+    "url": "https://www.threads.net/@tugumudamarathon/post/th_off_2026_fm",
+    "likes_count": 980,
+    "replies_count": 112,
+    "reposts_count": 145,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.96,
+      "discussed_edition": "2026",
+      "discussed_phase": "registration",
+      "stakeholder_role": "organizer_official",
+      "is_sarcastic": false,
+      "language": "id",
+      "english_translation": "Officially announced! Tugu Muda Marathon 2026 adds the 42K Full Marathon category on April 26, 2026.",
+      "is_relevant": true,
+      "aspects": [
+        {
+          "aspect": "event_management_comms",
+          "sentiment": "positive",
+          "evidence": "membuka kategori Full Marathon 42K"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_off_2026_traffic",
+    "post_type": "post",
+    "source_query": "official:tugumudamarathon",
+    "author_handle": "tugumudamarathon",
+    "is_official_post": true,
+    "text": "Info rekayasa lalu lintas TMM 2026 Minggu 26 April pukul 04.00-10.30 WIB di sekitar Tugu Muda, Pandanaran, dan Simpang Lima Semarang. Mohon maaf atas ketidaknyamanan pengguna jalan.",
+    "published_at": "2026-04-24T16:00:00+07:00",
+    "url": "https://x.com/tugumudamarathon/status/x_off_2026_traffic",
+    "likes_count": 410,
+    "replies_count": 88,
+    "reposts_count": 265,
+    "demo_meta": {
+      "sentiment": "neutral",
+      "confidence": 0.94,
+      "discussed_edition": "2026",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "organizer_official",
+      "is_sarcastic": false,
+      "language": "id",
+      "english_translation": "Traffic detour notice for TMM 2026 on Sunday April 26, 04:00-10:30 WIB around Tugu Muda, Pandanaran, and Simpang Lima Semarang.",
+      "is_relevant": true,
+      "aspects": [
+        {
+          "aspect": "semarang_traffic_impact",
+          "sentiment": "neutral",
+          "evidence": "rekayasa lalu lintas Tugu Muda Pandanaran"
+        },
+        {
+          "aspect": "event_management_comms",
+          "sentiment": "positive",
+          "evidence": "Info rekayasa lalu lintas"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "facebook",
+    "native_id": "fb_off_2025_rpc",
+    "post_type": "post",
+    "source_query": "official:tugumudamarathon",
+    "author_handle": "tugumudamarathon",
+    "is_official_post": true,
+    "text": "Pengambilan Race Pack (RPC) Tugu Muda Marathon 2025 dibuka 10-12 April dengan sistem antrean digital berbasis QR Code untuk menghindari penumpukan.",
+    "published_at": "2025-04-08T12:00:00+07:00",
+    "url": "https://www.facebook.com/tugumudamarathon/posts/fb_off_2025_rpc",
+    "likes_count": 620,
+    "replies_count": 74,
+    "reposts_count": 90,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.95,
+      "discussed_edition": "2025",
+      "discussed_phase": "racepack_collection",
+      "stakeholder_role": "organizer_official",
+      "is_sarcastic": false,
+      "language": "id",
+      "english_translation": "Tugu Muda Marathon 2025 Race Pack Collection opens April 10-12 using a QR code digital queue system to avoid crowding.",
+      "is_relevant": true,
+      "aspects": [
+        {
+          "aspect": "racepack_collection",
+          "sentiment": "positive",
+          "evidence": "sistem antrean digital berbasis QR Code"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "instagram",
+    "native_id": "ig_off_2027_save_date",
+    "post_type": "post",
+    "source_query": "official:tugumudamarathon",
+    "author_handle": "tugumudamarathon",
+    "is_official_post": true,
+    "text": "SAVE THE DATE! Tugu Muda Marathon 2027 siap digelar 25 April 2027 di Semarang. Siap kembali ke kota atlas? #TMM2027 #TuguMudaMarathon",
+    "published_at": "2026-09-15T10:00:00+07:00",
+    "url": "https://www.instagram.com/p/ig_off_2027_save_date/",
+    "likes_count": 2540,
+    "replies_count": 310,
+    "reposts_count": 0,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.96,
+      "discussed_edition": "2027",
+      "discussed_phase": "registration",
+      "stakeholder_role": "organizer_official",
+      "is_sarcastic": false,
+      "language": "id",
+      "english_translation": "SAVE THE DATE! Tugu Muda Marathon 2027 is set for April 25, 2027 in Semarang.",
+      "is_relevant": true,
+      "aspects": [
+        {
+          "aspect": "race_atmosphere",
+          "sentiment": "positive",
+          "evidence": "siap digelar 25 April 2027"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "facebook",
+    "native_id": "fb_off_2026_post",
+    "post_type": "post",
+    "source_query": "official:tugumudamarathon",
+    "author_handle": "tugumudamarathon",
+    "is_official_post": true,
+    "text": "Foto resmi dan hasil catatan waktu Tugu Muda Marathon 2026 sudah dapat diakses melalui tautan di bio dan email peserta.",
+    "published_at": "2026-04-28T13:00:00+07:00",
+    "url": "https://www.facebook.com/tugumudamarathon/posts/fb_off_2026_post",
+    "likes_count": 875,
+    "replies_count": 105,
+    "reposts_count": 48,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.95,
+      "discussed_edition": "2026",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "organizer_official",
+      "is_sarcastic": false,
+      "language": "id",
+      "english_translation": "Official race photos and chip timing results for Tugu Muda Marathon 2026 are now accessible via link in bio and participant email.",
+      "is_relevant": true,
+      "aspects": [
+        {
+          "aspect": "event_management_comms",
+          "sentiment": "positive",
+          "evidence": "Foto resmi dan hasil catatan waktu sudah dapat diakses"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "instagram",
+    "native_id": "in_pub_001",
+    "parent_native_id": "ig_off_2024_reg",
+    "post_type": "comment",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "pelari_semarang99",
+    "is_official_post": false,
+    "text": "Min ini web pendaftaran TMM 2024 down terus dari jam 9 pagi, pas checkout muter-muter mulu terus saldo kepotong tapi email konfirmasi belum masuk.",
+    "published_at": "2024-02-15T10:25:00+07:00",
+    "url": "https://instagram.example.com/pelari_semarang99/in_pub_001",
+    "likes_count": 312,
+    "replies_count": 45,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "registration",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Admin, the TMM 2024 registration website keeps crashing since 9 AM, payment got deducted while spinning and no confirmation email arrived.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "registration_website",
+          "sentiment": "negative",
+          "evidence": "web pendaftaran down terus, email konfirmasi belum masuk"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_002",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "andi_5k_run",
+    "is_official_post": false,
+    "text": "War tiket Tugu Muda Marathon 2024 servernya ngos-ngosan parah, baru 5 menit buka langsung 502 bad gateway.",
+    "published_at": "2024-02-15T09:14:00+07:00",
+    "url": "https://x.example.com/andi_5k_run/x_pub_002",
+    "likes_count": 145,
+    "replies_count": 22,
+    "reposts_count": 31,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "registration",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Tugu Muda Marathon 2024 ticket war server struggled badly, hit 502 bad gateway within 5 minutes.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "registration_website",
+          "sentiment": "negative",
+          "evidence": "servernya ngos-ngosan, 502 bad gateway"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "threads",
+    "native_id": "th_pub_003",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "budi_jogging",
+    "is_official_post": false,
+    "text": "Akhirnya dapet slot HM 21K TMM 2024 setelah refresh 20 kali, semoga pas race day rapih ya panitia.",
+    "published_at": "2024-02-16T18:10:00+07:00",
+    "url": "https://threads.example.com/budi_jogging/th_pub_003",
+    "likes_count": 38,
+    "replies_count": 5,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "neutral",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "registration",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Finally got a 21K HM slot for TMM 2024 after 20 refreshes; hopefully race day runs smoothly.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "registration_website",
+          "sentiment": "neutral",
+          "evidence": "dapet slot setelah refresh 20 kali"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "facebook",
+    "native_id": "fa_pub_004",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "rina_pelari_jtg",
+    "is_official_post": false,
+    "text": "Info pengambilan racepack TMM 2024 mepet banget H-2 baru diumumin lokasi detailnya, yang dari luar kota bingung atur jadwal kereta.",
+    "published_at": "2024-05-14T19:40:00+07:00",
+    "url": "https://facebook.example.com/rina_pelari_jtg/fa_pub_004",
+    "likes_count": 89,
+    "replies_count": 18,
+    "reposts_count": 6,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "registration",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "TMM 2024 racepack pickup details were announced way too last-minute, making train scheduling hard for out-of-town runners.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "event_management_comms",
+          "sentiment": "negative",
+          "evidence": "mepet banget H-2 baru diumumin"
+        },
+        {
+          "aspect": "racepack_collection",
+          "sentiment": "negative",
+          "evidence": "pengambilan racepack bingung"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "instagram",
+    "native_id": "in_pub_005",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "denny_pace6",
+    "is_official_post": false,
+    "text": "Antrean RPC TMM 2024 chaos banget sumpah, desak-desakan panas-panasan hampir 2 jam cuma buat ambil bib sama jersey.",
+    "published_at": "2024-05-17T15:30:00+07:00",
+    "url": "https://instagram.example.com/denny_pace6/in_pub_005",
+    "likes_count": 420,
+    "replies_count": 64,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "racepack_collection",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "TMM 2024 RPC queue was total chaos, packed and sweltering for nearly 2 hours just to pick up bib and jersey.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "racepack_collection",
+          "sentiment": "negative",
+          "evidence": "antrean RPC chaos, desak-desakan hampir 2 jam"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_006",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "sekar_lari",
+    "is_official_post": false,
+    "text": "Mantap banget sistem RPC Tugu Muda Marathon 2024, antriannya berasa kayak lagi ngantre sembako lebaran 👍",
+    "published_at": "2024-05-18T11:20:00+07:00",
+    "url": "https://x.example.com/sekar_lari/x_pub_006",
+    "likes_count": 530,
+    "replies_count": 71,
+    "reposts_count": 118,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "racepack_collection",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": true,
+      "sarcasm_note": "Ironic praise ('mantap banget') mocking the chaotic 2-hour RPC queue.",
+      "language": "id",
+      "english_translation": "Amazing TMM 2024 RPC system—the queue felt like lining up for holiday food rations.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "racepack_collection",
+          "sentiment": "negative",
+          "evidence": "antriannya kayak ngantre sembako"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "threads",
+    "native_id": "th_pub_007",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "ivan_semarangan",
+    "is_official_post": false,
+    "text": "Bahan jersey TMM 2024 lumayan adem sih sebenernya, cuma size chart-nya agak kekecilan dibanding event lain.",
+    "published_at": "2024-05-18T17:05:00+07:00",
+    "url": "https://threads.example.com/ivan_semarangan/th_pub_007",
+    "likes_count": 27,
+    "replies_count": 6,
+    "reposts_count": 1,
+    "demo_meta": {
+      "sentiment": "neutral",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "racepack_collection",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "TMM 2024 jersey fabric is actually quite breathable, though sizing runs a bit small compared to other races.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "jersey_medal",
+          "sentiment": "neutral",
+          "evidence": "bahan lumayan adem cuma size agak kekecilan"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_008",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "fajar_hm",
+    "is_official_post": false,
+    "text": "Parah banget TMM 2024! Water station KM 7 dan KM 12 airnya udah habis tak bersisa, pelari 21K dehidrasi di tengah panas Semarang.",
+    "published_at": "2024-05-19T08:45:00+07:00",
+    "url": "https://x.example.com/fajar_hm/x_pub_008",
+    "likes_count": 890,
+    "replies_count": 132,
+    "reposts_count": 240,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Terrible TMM 2024! Water stations at KM 7 and KM 12 were completely out of water, leaving 21K runners dehydrated in the Semarang heat.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "hydration_water_stations",
+          "sentiment": "negative",
+          "evidence": "WS KM 7 dan KM 12 airnya habis"
+        },
+        {
+          "aspect": "race_atmosphere",
+          "sentiment": "negative",
+          "evidence": "panas Semarang"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "threads",
+    "native_id": "th_pub_009",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "nisa_runners",
+    "is_official_post": false,
+    "text": "Keren banget panitia Tugu Muda Marathon 2024, baru KM 6 air minum di WS udah ghoib semua, sekalian ngajarin pelari latihan puasa 🙏",
+    "published_at": "2024-05-19T09:10:00+07:00",
+    "url": "https://threads.example.com/nisa_runners/th_pub_009",
+    "likes_count": 610,
+    "replies_count": 83,
+    "reposts_count": 142,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": true,
+      "sarcasm_note": "Ironic 'keren banget' praising organizers while pointing out empty water stations.",
+      "language": "id",
+      "english_translation": "So awesome by TMM 2024 organizers—by KM 6 all drinking water at the WS vanished, teaching runners how to fast.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "hydration_water_stations",
+          "sentiment": "negative",
+          "evidence": "air minum di WS udah ghoib semua"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "instagram",
+    "native_id": "in_pub_010",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "bagus_trail",
+    "is_official_post": false,
+    "text": "Banyak pelari 10K sama 21K yang nyasar di perempatan karena marka penunjuk arah kurang jelas dan marshal di persimpangan pada bingung.",
+    "published_at": "2024-05-19T09:55:00+07:00",
+    "url": "https://instagram.example.com/bagus_trail/in_pub_010",
+    "likes_count": 540,
+    "replies_count": 79,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Many 10K and 21K runners got lost at intersections due to unclear directional signage and confused marshals.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "route_sterilization",
+          "sentiment": "negative",
+          "evidence": "pelari nyasar, marka kurang jelas"
+        },
+        {
+          "aspect": "marshals_safety_medical",
+          "sentiment": "negative",
+          "evidence": "marshal di persimpangan bingung"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "facebook",
+    "native_id": "fa_pub_011",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "hendra_warga_smg",
+    "is_official_post": false,
+    "text": "Minggu pagi mau nganter ibu ke rumah sakit kejebak macet total di Pandanaran gara-gara penutupan jalan Tugu Muda Marathon tanpa sosialisasi yang jelas ke warga.",
+    "published_at": "2024-05-19T08:30:00+07:00",
+    "url": "https://facebook.example.com/hendra_warga_smg/fa_pub_011",
+    "likes_count": 410,
+    "replies_count": 96,
+    "reposts_count": 54,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "local_semarang_resident",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Sunday morning trying to take my mom to the hospital got stuck in total gridlock on Pandanaran due to unannounced TMM road closures.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "semarang_traffic_impact",
+          "sentiment": "negative",
+          "evidence": "kejebak macet total di Pandanaran tanpa sosialisasi"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_012",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "cah_simpanglima",
+    "is_official_post": false,
+    "text": "Piye iki lur, wong Semarang arep budal kerjo isuk-isuk malah muter-muter ora iso lewat Tugu Muda, rambu pengalihan ora cetha.",
+    "published_at": "2024-05-19T07:50:00+07:00",
+    "url": "https://x.example.com/cah_simpanglima/x_pub_012",
+    "likes_count": 275,
+    "replies_count": 41,
+    "reposts_count": 68,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "local_semarang_resident",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "jv",
+      "english_translation": "What is this, folks—Semarang locals heading to work early morning got stuck detouring around Tugu Muda with unclear traffic signs.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "semarang_traffic_impact",
+          "sentiment": "negative",
+          "evidence": "muter-muter ora iso lewat Tugu Muda, rambu pengalihan ora cetha"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "instagram",
+    "native_id": "in_pub_013",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "yudi_pacemaker",
+    "is_official_post": false,
+    "text": "Apresiasi buat warga Semarang sama komunitas cheering yang tetep nyemangatin di pinggir jalan walau acaranya banyak kekurangan.",
+    "published_at": "2024-05-19T11:15:00+07:00",
+    "url": "https://instagram.example.com/yudi_pacemaker/in_pub_013",
+    "likes_count": 185,
+    "replies_count": 14,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Appreciation to Semarang residents and cheering squads who kept encouraging runners along the course despite event flaws.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "race_atmosphere",
+          "sentiment": "positive",
+          "evidence": "komunitas cheering tetep nyemangatin"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "instagram",
+    "native_id": "in_pub_014",
+    "parent_native_id": "ig_off_2024_apology",
+    "post_type": "comment",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "tina_marathoner",
+    "is_official_post": false,
+    "text": "Minta maaf aja nggak cukup min, kemarin ada pelari yang sampai pingsan karena WS kering dan ambulans telat datang. Evaluasi total buat EO Dolan Aja Dulu!",
+    "published_at": "2024-05-21T15:10:00+07:00",
+    "url": "https://instagram.example.com/tina_marathoner/in_pub_014",
+    "likes_count": 720,
+    "replies_count": 94,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Saying sorry isn't enough, admin—yesterday a runner fainted because WS were dry and the ambulance arrived late.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "event_management_comms",
+          "sentiment": "negative",
+          "evidence": "Minta maaf aja nggak cukup, evaluasi total"
+        },
+        {
+          "aspect": "hydration_water_stations",
+          "sentiment": "negative",
+          "evidence": "WS kering"
+        },
+        {
+          "aspect": "marshals_safety_medical",
+          "sentiment": "negative",
+          "evidence": "ambulans telat datang"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "instagram",
+    "native_id": "in_pub_015",
+    "parent_native_id": "ig_off_2024_apology",
+    "post_type": "comment",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "rehan_10k",
+    "is_official_post": false,
+    "text": "Setuju, tolong perbaiki dulu dari manajemen RPC sama sterilisasi rute sebelum bikin edisi berikutnya. Medali finisher-nya sih bagus tapi pengalamannya zonk.",
+    "published_at": "2024-05-21T16:40:00+07:00",
+    "url": "https://instagram.example.com/rehan_10k/in_pub_015",
+    "likes_count": 265,
+    "replies_count": 29,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Agreed, fix RPC management and route sterilization before the next edition. The finisher medal looks nice, though the overall experience was a flop.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "racepack_collection",
+          "sentiment": "negative",
+          "evidence": "perbaiki manajemen RPC"
+        },
+        {
+          "aspect": "route_sterilization",
+          "sentiment": "negative",
+          "evidence": "sterilisasi rute"
+        },
+        {
+          "aspect": "jersey_medal",
+          "sentiment": "positive",
+          "evidence": "Medali finisher bagus"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "facebook",
+    "native_id": "fa_pub_016",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "komunitas_lari_jateng",
+    "is_official_post": false,
+    "text": "Catatan penting pasca TMM 2024: rute masih banyak motor nyelonong di KM 8-14 dan catatan waktu chip banyak yang nggak kebaca.",
+    "published_at": "2024-05-22T10:00:00+07:00",
+    "url": "https://facebook.example.com/komunitas_lari_jateng/fa_pub_016",
+    "likes_count": 340,
+    "replies_count": 63,
+    "reposts_count": 47,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "spectator_general_public",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Key post-race notes from TMM 2024: motorbikes still entered the course at KM 8-14 and many timing chips failed to record.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "route_sterilization",
+          "sentiment": "negative",
+          "evidence": "banyak motor nyelonong"
+        },
+        {
+          "aspect": "event_management_comms",
+          "sentiment": "negative",
+          "evidence": "catatan waktu chip nggak kebaca"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "threads",
+    "native_id": "th_pub_017",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "kevin_strava",
+    "is_official_post": false,
+    "text": "Kapok daftar lagi kalau EO-nya masih sama tanpa pembenahan WS dan medis. Sayang banget padahal icon Tugu Muda keren buat sport tourism Semarang.",
+    "published_at": "2024-05-23T20:15:00+07:00",
+    "url": "https://threads.example.com/kevin_strava/th_pub_017",
+    "likes_count": 156,
+    "replies_count": 19,
+    "reposts_count": 21,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "I'd think twice before registering again unless the organizer overhauls WS and medical support. A shame since Tugu Muda is great for Semarang sport tourism.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "hydration_water_stations",
+          "sentiment": "negative",
+          "evidence": "pembenahan WS"
+        },
+        {
+          "aspect": "marshals_safety_medical",
+          "sentiment": "negative",
+          "evidence": "medis"
+        },
+        {
+          "aspect": "race_atmosphere",
+          "sentiment": "positive",
+          "evidence": "icon Tugu Muda keren buat sport tourism"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_018",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "dina_runclub",
+    "is_official_post": false,
+    "text": "Medali Tugu Muda Marathon 2024 detail ukirannya apik tenan, cuma sayang race-nya bikin trauma kehabisan air.",
+    "published_at": "2024-05-24T09:05:00+07:00",
+    "url": "https://x.example.com/dina_runclub/x_pub_018",
+    "likes_count": 198,
+    "replies_count": 17,
+    "reposts_count": 25,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "mixed",
+      "english_translation": "The Tugu Muda Marathon 2024 medal engraving is gorgeous, just a shame the race traumatized us by running out of water.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "jersey_medal",
+          "sentiment": "positive",
+          "evidence": "Medali detail ukirannya apik tenan"
+        },
+        {
+          "aspect": "hydration_water_stations",
+          "sentiment": "negative",
+          "evidence": "kehabisan air"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "facebook",
+    "native_id": "fa_pub_019",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "pak_slamet_semarang",
+    "is_official_post": false,
+    "text": "Sebagai warga Semarang sebenernya seneng kota ramai pelari dari luar kota, cuma koordinasi tutup jalan kemarin bikin macet parah sampai Kalibanteng.",
+    "published_at": "2024-05-20T12:20:00+07:00",
+    "url": "https://facebook.example.com/pak_slamet_semarang/fa_pub_019",
+    "likes_count": 122,
+    "replies_count": 28,
+    "reposts_count": 9,
+    "demo_meta": {
+      "sentiment": "neutral",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "local_semarang_resident",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "As a Semarang resident I'm glad to see out-of-town runners visit, though yesterday's road closure coordination caused heavy traffic up to Kalibanteng.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "race_atmosphere",
+          "sentiment": "positive",
+          "evidence": "seneng kota ramai pelari"
+        },
+        {
+          "aspect": "semarang_traffic_impact",
+          "sentiment": "negative",
+          "evidence": "macet parah sampai Kalibanteng"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_020",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "yoga_pacer",
+    "is_official_post": false,
+    "text": "Honest review of TMM 2024: great city backdrop around Lawang Sewu, terrible water station planning and zero road sterilization after KM 10.",
+    "published_at": "2024-05-20T18:30:00+07:00",
+    "url": "https://x.example.com/yoga_pacer/x_pub_020",
+    "likes_count": 215,
+    "replies_count": 24,
+    "reposts_count": 39,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "en",
+      "english_translation": "",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "race_atmosphere",
+          "sentiment": "positive",
+          "evidence": "great city backdrop around Lawang Sewu"
+        },
+        {
+          "aspect": "hydration_water_stations",
+          "sentiment": "negative",
+          "evidence": "terrible water station planning"
+        },
+        {
+          "aspect": "route_sterilization",
+          "sentiment": "negative",
+          "evidence": "zero road sterilization"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "threads",
+    "native_id": "th_pub_021",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "ari_fotolari",
+    "is_official_post": false,
+    "text": "Nonton di area Kota Lama tadi pagi seru sih, pelari tetap semangat meski matahari Semarang udah terik jam 7.",
+    "published_at": "2024-05-19T12:00:00+07:00",
+    "url": "https://threads.example.com/ari_fotolari/th_pub_021",
+    "likes_count": 64,
+    "replies_count": 7,
+    "reposts_count": 4,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "spectator_general_public",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Watching at Kota Lama this morning was fun—runners stayed upbeat even though the Semarang sun got intense by 7 AM.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "race_atmosphere",
+          "sentiment": "positive",
+          "evidence": "Nonton di Kota Lama seru, pelari semangat"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "instagram",
+    "native_id": "in_pub_022",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "siska_5k",
+    "is_official_post": false,
+    "text": "Untung ikut 5K jadi masih kebagian minum di finish area, tapi kasihan banget temen-temen 21K yang cerita WS kosong melompong.",
+    "published_at": "2024-05-19T13:10:00+07:00",
+    "url": "https://instagram.example.com/siska_5k/in_pub_022",
+    "likes_count": 205,
+    "replies_count": 19,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Luckily I ran the 5K so I still got drinks at the finish, but I really feel for 21K friends who said WS were bone dry.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "hydration_water_stations",
+          "sentiment": "negative",
+          "evidence": "21K cerita WS kosong melompong"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "facebook",
+    "native_id": "fa_pub_023",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "eko_semarang",
+    "is_official_post": false,
+    "text": "Event gede kok info penutupan jalannya nggak masuk spanduk jalan raya sebelumnya, warga jadi kaget semua pas Minggu pagi.",
+    "published_at": "2024-05-19T10:15:00+07:00",
+    "url": "https://facebook.example.com/eko_semarang/fa_pub_023",
+    "likes_count": 180,
+    "replies_count": 33,
+    "reposts_count": 14,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "local_semarang_resident",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "How does a major event not put up street closure banners beforehand? Residents were all caught off guard on Sunday morning.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "semarang_traffic_impact",
+          "sentiment": "negative",
+          "evidence": "penutupan jalan warga kaget"
+        },
+        {
+          "aspect": "event_management_comms",
+          "sentiment": "negative",
+          "evidence": "nggak masuk spanduk sebelumnya"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_024",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "maya_runner",
+    "is_official_post": false,
+    "text": "Baru kali ini ikut lomba lari tapi pas RPC sistem verifikasinya manual tulis tangan, pantesan antreannya mengular.",
+    "published_at": "2024-05-17T18:45:00+07:00",
+    "url": "https://x.example.com/maya_runner/x_pub_024",
+    "likes_count": 164,
+    "replies_count": 21,
+    "reposts_count": 18,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "racepack_collection",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "First time joining a race where RPC verification was done manually by handwriting—no wonder the queue snaked out.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "racepack_collection",
+          "sentiment": "negative",
+          "evidence": "verifikasi manual tulis tangan, antrean mengular"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "threads",
+    "native_id": "th_pub_025",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "dimas_fit",
+    "is_official_post": false,
+    "text": "Harganya lumayan mahal buat ukuran race debutan, eh pas hari-H eksekusinya masih berantakan banget.",
+    "published_at": "2024-05-20T08:40:00+07:00",
+    "url": "https://threads.example.com/dimas_fit/th_pub_025",
+    "likes_count": 92,
+    "replies_count": 11,
+    "reposts_count": 7,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "The entry fee was quite pricey for a debut race, yet race-day execution turned out messy.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "registration_website",
+          "sentiment": "negative",
+          "evidence": "Harganya lumayan mahal"
+        },
+        {
+          "aspect": "event_management_comms",
+          "sentiment": "negative",
+          "evidence": "eksekusinya berantakan"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "instagram",
+    "native_id": "in_pub_026",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "raka_runners_smg",
+    "is_official_post": false,
+    "text": "Daftar TMM 2025 jauh lebih mulus nih dibanding drama tahun lalu, checkout langsung beres dapet invoice.",
+    "published_at": "2024-11-20T11:15:00+07:00",
+    "url": "https://instagram.example.com/raka_runners_smg/in_pub_026",
+    "likes_count": 148,
+    "replies_count": 12,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2025",
+      "discussed_phase": "registration",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Registering for TMM 2025 is way smoother than last year's drama—checkout went right through with an instant invoice.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "registration_website",
+          "sentiment": "positive",
+          "evidence": "Daftar jauh lebih mulus, checkout langsung beres"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_027",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "ilham_10k",
+    "is_official_post": false,
+    "text": "Sempet ragu daftar Tugu Muda Marathon 2025 gara-gara trauma 2024, tapi katanya tahun ini manajemennya udah ganti dan lebih siap. Bismillah gas!",
+    "published_at": "2025-01-12T19:00:00+07:00",
+    "url": "https://x.example.com/ilham_10k/x_pub_027",
+    "likes_count": 84,
+    "replies_count": 16,
+    "reposts_count": 5,
+    "demo_meta": {
+      "sentiment": "neutral",
+      "confidence": 0.93,
+      "discussed_edition": "2025",
+      "discussed_phase": "registration",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Was hesitant to join TMM 2025 after 2024 trauma, but heard management improved this year. Let's give it a shot!",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "event_management_comms",
+          "sentiment": "neutral",
+          "evidence": "ragu karena 2024 tapi manajemen lebih siap"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "threads",
+    "native_id": "th_pub_028",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "linda_jogja",
+    "is_official_post": false,
+    "text": "Early bird TMM 2025 langsung ludes dalam beberapa jam, animo pelari ke Semarang masih tinggi ternyata.",
+    "published_at": "2024-12-05T14:20:00+07:00",
+    "url": "https://threads.example.com/linda_jogja/th_pub_028",
+    "likes_count": 73,
+    "replies_count": 8,
+    "reposts_count": 6,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2025",
+      "discussed_phase": "registration",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "TMM 2025 early bird sold out in a few hours—runner enthusiasm for Semarang remains high.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "registration_website",
+          "sentiment": "positive",
+          "evidence": "Early bird ludes, animo tinggi"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "facebook",
+    "native_id": "fa_pub_029",
+    "parent_native_id": "fb_off_2025_rpc",
+    "post_type": "comment",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "arief_marathon",
+    "is_official_post": false,
+    "text": "RPC TMM 2025 pake QR code beneran cepet banget! Datang jam 11 siang cuma 10 menit udah beres ambil racepack, beda jauh sama tahun kemarin.",
+    "published_at": "2025-04-11T12:15:00+07:00",
+    "url": "https://facebook.example.com/arief_marathon/fa_pub_029",
+    "likes_count": 194,
+    "replies_count": 22,
+    "reposts_count": 11,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2025",
+      "discussed_phase": "racepack_collection",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "TMM 2025 RPC with QR code was genuinely super fast! Arrived at 11 AM and finished in 10 minutes—night and day compared to last year.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "racepack_collection",
+          "sentiment": "positive",
+          "evidence": "pake QR code cepet cuma 10 menit beres"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "facebook",
+    "native_id": "fa_pub_030",
+    "parent_native_id": "fb_off_2025_rpc",
+    "post_type": "comment",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "sari_solo",
+    "is_official_post": false,
+    "text": "Jersey TMM 2025 warnanya keren sih, tapi antrean penukaran ukuran di booth agak lambat tadi sore.",
+    "published_at": "2025-04-11T17:45:00+07:00",
+    "url": "https://facebook.example.com/sari_solo/fa_pub_030",
+    "likes_count": 47,
+    "replies_count": 9,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "neutral",
+      "confidence": 0.93,
+      "discussed_edition": "2025",
+      "discussed_phase": "racepack_collection",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "The 2025 TMM jersey colorway looks great, though the size-exchange booth queue moved a bit slowly this afternoon.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "jersey_medal",
+          "sentiment": "positive",
+          "evidence": "Jersey warnanya keren"
+        },
+        {
+          "aspect": "racepack_collection",
+          "sentiment": "neutral",
+          "evidence": "antrean penukaran ukuran agak lambat"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "instagram",
+    "native_id": "in_pub_031",
+    "parent_native_id": "ig_off_2025_raceday",
+    "post_type": "comment",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "nanda_hm21",
+    "is_official_post": false,
+    "text": "Alhamdulillah TMM 2025 pecah banget! Air sama isotonik di tiap WS melimpah sampai pelari belakang, ada es batu juga lagi. Ini baru redemption arc!",
+    "published_at": "2025-04-13T12:10:00+07:00",
+    "url": "https://instagram.example.com/nanda_hm21/in_pub_031",
+    "likes_count": 680,
+    "replies_count": 54,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2025",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Thankfully TMM 2025 was awesome! Water and isotonic drinks were plentiful at every WS even for back-of-pack runners, plus ice! True redemption arc.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "hydration_water_stations",
+          "sentiment": "positive",
+          "evidence": "Air sama isotonik melimpah ada es batu"
+        },
+        {
+          "aspect": "race_atmosphere",
+          "sentiment": "positive",
+          "evidence": "pecah banget redemption arc"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "instagram",
+    "native_id": "in_pub_032",
+    "parent_native_id": "ig_off_2025_raceday",
+    "post_type": "comment",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "wahyu_pacer",
+    "is_official_post": false,
+    "text": "Sterilisasi rute 2025 udah jauh lebih rapi, polisi sama marshal sigap di setiap belokan. Terima kasih panitia udah dengerin kritik tahun lalu.",
+    "published_at": "2025-04-13T12:45:00+07:00",
+    "url": "https://instagram.example.com/wahyu_pacer/in_pub_032",
+    "likes_count": 415,
+    "replies_count": 31,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2025",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "2025 route sterilization was much cleaner, police and marshals were alert at every turn. Thanks for listening to last year's feedback.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "route_sterilization",
+          "sentiment": "positive",
+          "evidence": "Sterilisasi rute jauh lebih rapi"
+        },
+        {
+          "aspect": "marshals_safety_medical",
+          "sentiment": "positive",
+          "evidence": "polisi sama marshal sigap"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_033",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "deni_semarang",
+    "is_official_post": false,
+    "text": "Dari tahun ke tahun sama aja kalau ada event lari di pusat kota: jalan Pemuda sampe Pandanaran macet ketutup, warga yang mau ke pasar mumet.",
+    "published_at": "2025-04-13T08:25:00+07:00",
+    "url": "https://x.example.com/deni_semarang/x_pub_033",
+    "likes_count": 230,
+    "replies_count": 47,
+    "reposts_count": 36,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2025",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "local_semarang_resident",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Same story whenever there's a downtown running event: Pemuda to Pandanaran streets blocked and jammed, locals heading to the market frustrated.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "semarang_traffic_impact",
+          "sentiment": "negative",
+          "evidence": "jalan Pemuda sampe Pandanaran macet ketutup"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "threads",
+    "native_id": "th_pub_034",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "putri_pace5",
+    "is_official_post": false,
+    "text": "Cuaca Semarang pagi ini panas pol tapi cheering di Kota Lama sama Simpang Lima bikin merinding. Finish strong 21K PB!",
+    "published_at": "2025-04-13T10:30:00+07:00",
+    "url": "https://threads.example.com/putri_pace5/th_pub_034",
+    "likes_count": 240,
+    "replies_count": 18,
+    "reposts_count": 14,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2025",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "mixed",
+      "english_translation": "Semarang weather was blazing hot this morning, yet cheering at Kota Lama and Simpang Lima gave me chills. Finished strong with a 21K PB!",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "race_atmosphere",
+          "sentiment": "positive",
+          "evidence": "cheering Kota Lama Simpang Lima bikin merinding, PB"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_035",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "rizal_komuter",
+    "is_official_post": false,
+    "text": "Bagus sih infonya udah H-2 disebar, tapi tetep aja pas jam 8 pagi pengendara motor di Simpang Lima pada klakson-klakson karena pengalihan arus sempit.",
+    "published_at": "2025-04-13T09:40:00+07:00",
+    "url": "https://x.example.com/rizal_komuter/x_pub_035",
+    "likes_count": 115,
+    "replies_count": 19,
+    "reposts_count": 12,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2025",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "local_semarang_resident",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Good that notices went out 2 days prior, yet at 8 AM motorcyclists around Simpang Lima still honked heavily due to narrow detours.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "event_management_comms",
+          "sentiment": "positive",
+          "evidence": "infonya udah H-2 disebar"
+        },
+        {
+          "aspect": "semarang_traffic_impact",
+          "sentiment": "negative",
+          "evidence": "pengendara motor klakson-klakson pengalihan sempit"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "facebook",
+    "native_id": "fa_pub_036",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "bambang_runner_jtg",
+    "is_official_post": false,
+    "text": "Review jujur Tugu Muda Marathon 2025: WS aman jaya, RPC cepat, medali berat dan cakep, cuma foto resmi belum muncul sampai H+4.",
+    "published_at": "2025-04-17T15:00:00+07:00",
+    "url": "https://facebook.example.com/bambang_runner_jtg/fa_pub_036",
+    "likes_count": 278,
+    "replies_count": 34,
+    "reposts_count": 15,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2025",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Honest review of TMM 2025: WS well-stocked, fast RPC, heavy gorgeous medal, only official photos hadn't appeared by Day+4.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "hydration_water_stations",
+          "sentiment": "positive",
+          "evidence": "WS aman jaya"
+        },
+        {
+          "aspect": "racepack_collection",
+          "sentiment": "positive",
+          "evidence": "RPC cepat"
+        },
+        {
+          "aspect": "jersey_medal",
+          "sentiment": "positive",
+          "evidence": "medali berat dan cakep"
+        },
+        {
+          "aspect": "event_management_comms",
+          "sentiment": "negative",
+          "evidence": "foto resmi belum muncul H+4"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "threads",
+    "native_id": "th_pub_037",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "galih_5k",
+    "is_official_post": false,
+    "text": "Eh serius TMM 2025 bagus banget perubahannya dibanding 2024 yang berantakan itu, semoga tahun depan nambah kategori Full Marathon 42K.",
+    "published_at": "2025-04-15T20:10:00+07:00",
+    "url": "https://threads.example.com/galih_5k/th_pub_037",
+    "likes_count": 132,
+    "replies_count": 15,
+    "reposts_count": 9,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2025",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Seriously, TMM 2025 improved hugely compared to messy 2024—hope next year adds a 42K Full Marathon category.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "event_management_comms",
+          "sentiment": "positive",
+          "evidence": "bagus banget perubahannya dibanding 2024"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_038",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "toni_sarcasm",
+    "is_official_post": false,
+    "text": "Keren banget panitia di KM 15 masih ada pengendara ojol yang nekat nerobos cone gara-gara marshal di gang kecil kurang satu orang 👍",
+    "published_at": "2025-04-13T08:55:00+07:00",
+    "url": "https://x.example.com/toni_sarcasm/x_pub_038",
+    "likes_count": 185,
+    "replies_count": 22,
+    "reposts_count": 27,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2025",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": true,
+      "sarcasm_note": "Ironic 'keren banget' pointing out a delivery motorbike breaching cones due to missing marshal.",
+      "language": "id",
+      "english_translation": "Awesome job—at KM 15 a motorbike rider still barged through cones because a side alley lacked a marshal.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "route_sterilization",
+          "sentiment": "negative",
+          "evidence": "ojol nekat nerobos cone"
+        },
+        {
+          "aspect": "marshals_safety_medical",
+          "sentiment": "negative",
+          "evidence": "marshal di gang kecil kurang"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "instagram",
+    "native_id": "in_pub_039",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "meli_semarang",
+    "is_official_post": false,
+    "text": "Senang banget lihat UMKM sekitar Simpang Lima ikut rame pas race weekend 2025, cuma kasihan pengendara yang kejebak macet pas jam gereja.",
+    "published_at": "2025-04-14T11:20:00+07:00",
+    "url": "https://instagram.example.com/meli_semarang/in_pub_039",
+    "likes_count": 98,
+    "replies_count": 13,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "neutral",
+      "confidence": 0.93,
+      "discussed_edition": "2025",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "spectator_general_public",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Loved seeing local SMEs around Simpang Lima thrive during 2025 race weekend, though felt for drivers stuck in traffic during Sunday church hours.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "race_atmosphere",
+          "sentiment": "positive",
+          "evidence": "UMKM sekitar Simpang Lima rame"
+        },
+        {
+          "aspect": "semarang_traffic_impact",
+          "sentiment": "negative",
+          "evidence": "kejebak macet pas jam gereja"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "facebook",
+    "native_id": "fa_pub_040",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "hesti_21k",
+    "is_official_post": false,
+    "text": "Overall TMM 2025 worth it banget! Timing keluar hari itu juga, medali apik, dan tim medis cepat tanggap waktu ada pelari kram di KM 18.",
+    "published_at": "2025-04-14T19:30:00+07:00",
+    "url": "https://facebook.example.com/hesti_21k/fa_pub_040",
+    "likes_count": 260,
+    "replies_count": 21,
+    "reposts_count": 19,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2025",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Overall TMM 2025 was totally worth it! Timing came out same day, nice medal, and medics responded quickly to cramping runners at KM 18.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "event_management_comms",
+          "sentiment": "positive",
+          "evidence": "Timing keluar hari itu juga"
+        },
+        {
+          "aspect": "jersey_medal",
+          "sentiment": "positive",
+          "evidence": "medali apik"
+        },
+        {
+          "aspect": "marshals_safety_medical",
+          "sentiment": "positive",
+          "evidence": "tim medis cepat tanggap"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_041",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "eko_runs",
+    "is_official_post": false,
+    "text": "TMM 2025 had much better hydration and route marshaling compared to the chaotic inaugural year. Great comeback for Semarang!",
+    "published_at": "2025-04-15T09:15:00+07:00",
+    "url": "https://x.example.com/eko_runs/x_pub_041",
+    "likes_count": 110,
+    "replies_count": 8,
+    "reposts_count": 14,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2025",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "en",
+      "english_translation": "",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "hydration_water_stations",
+          "sentiment": "positive",
+          "evidence": "much better hydration"
+        },
+        {
+          "aspect": "marshals_safety_medical",
+          "sentiment": "positive",
+          "evidence": "better route marshaling"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "threads",
+    "native_id": "th_pub_042",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "dita_run",
+    "is_official_post": false,
+    "text": "Sayangnya pas post-race 2025 medali beberapa finisher 10K sempat ketuker talinya, untung bisa ditukar langsung di booth.",
+    "published_at": "2025-04-16T14:00:00+07:00",
+    "url": "https://threads.example.com/dita_run/th_pub_042",
+    "likes_count": 41,
+    "replies_count": 5,
+    "reposts_count": 1,
+    "demo_meta": {
+      "sentiment": "neutral",
+      "confidence": 0.93,
+      "discussed_edition": "2025",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Unfortunately after 2025 race some 10K medal lanyards were swapped, though thankfully exchangeable at the booth.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "jersey_medal",
+          "sentiment": "neutral",
+          "evidence": "tali medali ketuker tapi bisa ditukar"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "instagram",
+    "native_id": "in_pub_043",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "bayu_jkt",
+    "is_official_post": false,
+    "text": "Telat review tapi mau muji RPC TMM 2025 kemarin yang super sat-set cuma 5 menit kelar tanpa drama antre panjang.",
+    "published_at": "2025-04-20T16:10:00+07:00",
+    "url": "https://instagram.example.com/bayu_jkt/in_pub_043",
+    "likes_count": 88,
+    "replies_count": 6,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2025",
+      "discussed_phase": "racepack_collection",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Late review, but huge praise for TMM 2025 RPC which took just 5 minutes with zero long queue drama.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "racepack_collection",
+          "sentiment": "positive",
+          "evidence": "RPC super sat-set 5 menit kelar"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "facebook",
+    "native_id": "fa_pub_044",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "warga_pandanaran",
+    "is_official_post": false,
+    "text": "Saran buat tahun depan, rute jangan muter-muter di jalan protokol pas jam 9 ke atas supaya warga yang berangkat kerja Minggu nggak kesusahan.",
+    "published_at": "2025-04-18T09:30:00+07:00",
+    "url": "https://facebook.example.com/warga_pandanaran/fa_pub_044",
+    "likes_count": 152,
+    "replies_count": 27,
+    "reposts_count": 11,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2025",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "local_semarang_resident",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Suggestion for next year: avoid looping on main roads past 9 AM so Sunday workers don't struggle.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "semarang_traffic_impact",
+          "sentiment": "negative",
+          "evidence": "warga berangkat kerja Minggu kesusahan"
+        },
+        {
+          "aspect": "route_sterilization",
+          "sentiment": "neutral",
+          "evidence": "rute jangan muter di jalan protokol"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "threads",
+    "native_id": "th_pub_045",
+    "parent_native_id": "th_off_2026_fm",
+    "post_type": "reply",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "adit_42k",
+    "is_official_post": false,
+    "text": "Akhirnya Tugu Muda Marathon 2026 buka Full Marathon 42K! Resmi jadi marathon beneran sesuai namanya, langsung gas daftar!",
+    "published_at": "2025-11-10T11:20:00+07:00",
+    "url": "https://threads.example.com/adit_42k/th_pub_045",
+    "likes_count": 210,
+    "replies_count": 19,
+    "reposts_count": 18,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "registration",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Finally TMM 2026 opens a 42K Full Marathon! Truly living up to its name—signing up right away!",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "event_management_comms",
+          "sentiment": "positive",
+          "evidence": "buka Full Marathon 42K"
+        },
+        {
+          "aspect": "registration_website",
+          "sentiment": "positive",
+          "evidence": "langsung gas daftar"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "threads",
+    "native_id": "th_pub_046",
+    "parent_native_id": "th_off_2026_fm",
+    "post_type": "reply",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "candra_runner",
+    "is_official_post": false,
+    "text": "Slot 42K TMM 2026 harganya agak naik dibanding 21K tahun lalu, tapi masih masuk akal lah kalau standar hydration sama sterilisasinya terjaga.",
+    "published_at": "2025-11-11T09:15:00+07:00",
+    "url": "https://threads.example.com/candra_runner/th_pub_046",
+    "likes_count": 95,
+    "replies_count": 14,
+    "reposts_count": 3,
+    "demo_meta": {
+      "sentiment": "neutral",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "registration",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "TMM 2026 42K slot price went up a bit vs last year's 21K, still reasonable if hydration and sterilization standards hold.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "registration_website",
+          "sentiment": "neutral",
+          "evidence": "harga agak naik tapi masuk akal"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_047",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "nino_war",
+    "is_official_post": false,
+    "text": "Registrasi TMM 2026 lancar banget meskipun ribuan orang rebutan early bird 42K dan 21K. Good job tim IT!",
+    "published_at": "2025-12-01T10:05:00+07:00",
+    "url": "https://x.example.com/nino_war/x_pub_047",
+    "likes_count": 175,
+    "replies_count": 11,
+    "reposts_count": 16,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "registration",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "TMM 2026 registration ran super smoothly even with thousands vying for 42K and 21K early bird slots. Good job IT team!",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "registration_website",
+          "sentiment": "positive",
+          "evidence": "Registrasi lancar meski ribuan orang rebutan"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "instagram",
+    "native_id": "in_pub_048",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "vika_marathons",
+    "is_official_post": false,
+    "text": "Expo & RPC TMM 2026 di Lawang Sewu vibes-nya juara banget! Ambil racepack lancar jaya, banyak tenant foto juga.",
+    "published_at": "2026-04-24T15:30:00+07:00",
+    "url": "https://instagram.example.com/vika_marathons/in_pub_048",
+    "likes_count": 390,
+    "replies_count": 28,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "racepack_collection",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "TMM 2026 Expo & RPC at Lawang Sewu had top-tier vibes! Smooth pickup and lots of photo booths.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "racepack_collection",
+          "sentiment": "positive",
+          "evidence": "RPC lancar jaya, expo juara"
+        },
+        {
+          "aspect": "race_atmosphere",
+          "sentiment": "positive",
+          "evidence": "vibes Lawang Sewu juara"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "facebook",
+    "native_id": "fa_pub_049",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "rudy_42k",
+    "is_official_post": false,
+    "text": "Ambil racepack 42K tadi siang tertib dan adem di aula, panitia ramah banget jelasin posisi drop bag buat besok subuh.",
+    "published_at": "2026-04-25T14:20:00+07:00",
+    "url": "https://facebook.example.com/rudy_42k/fa_pub_049",
+    "likes_count": 118,
+    "replies_count": 9,
+    "reposts_count": 4,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "racepack_collection",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Picked up 42K racepack this afternoon—orderly and cool inside the hall, staff explained drop-bag zones clearly.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "racepack_collection",
+          "sentiment": "positive",
+          "evidence": "tertib adem panitia ramah"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_050",
+    "parent_native_id": "x_off_2026_traffic",
+    "post_type": "reply",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "agus_commuter",
+    "is_official_post": false,
+    "text": "Makasih infonya min, tapi tutup sampai jam 10.30 WIB di Simpang Lima itu lumayan lama buat warga yang kerja Minggu pagi. Tolong jalur alternatif dijaga Dishub.",
+    "published_at": "2026-04-24T17:40:00+07:00",
+    "url": "https://x.example.com/agus_commuter/x_pub_050",
+    "likes_count": 184,
+    "replies_count": 26,
+    "reposts_count": 22,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "local_semarang_resident",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Thanks for the notice admin, though closing Simpang Lima until 10:30 WIB is pretty long for Sunday workers. Please staff detour routes with Dishub.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "semarang_traffic_impact",
+          "sentiment": "negative",
+          "evidence": "tutup sampai 10.30 WIB lama buat warga"
+        },
+        {
+          "aspect": "marshals_safety_medical",
+          "sentiment": "neutral",
+          "evidence": "jalur alternatif dijaga Dishub"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_051",
+    "parent_native_id": "x_off_2026_traffic",
+    "post_type": "reply",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "tari_warga",
+    "is_official_post": false,
+    "text": "Min kalau rute 42K muter kota sampai siang, warga sekitar Pandanaran keluar kompleknya lewat mana ya? Belum ada petunjuk jelas di perumahan.",
+    "published_at": "2026-04-25T19:10:00+07:00",
+    "url": "https://x.example.com/tari_warga/x_pub_051",
+    "likes_count": 142,
+    "replies_count": 18,
+    "reposts_count": 15,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "local_semarang_resident",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Admin, if the 42K route loops downtown until midday, how do Pandanaran neighborhood residents exit? No clear neighborhood signage yet.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "semarang_traffic_impact",
+          "sentiment": "negative",
+          "evidence": "keluar komplek lewat mana, belum ada petunjuk"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "instagram",
+    "native_id": "in_pub_052",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "farhan_fm",
+    "is_official_post": false,
+    "text": "Virgin Full Marathon di TMM 2026 pecah pol! Water station tiap 2.5 KM lengkap ada spons es, semangka, pisang, isotonik dingin. Panitia top!",
+    "published_at": "2026-04-26T12:20:00+07:00",
+    "url": "https://instagram.example.com/farhan_fm/in_pub_052",
+    "likes_count": 740,
+    "replies_count": 62,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "First Full Marathon at TMM 2026 was incredible! Water stations every 2.5 KM stocked with ice sponges, watermelon, bananas, and cold isotonic.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "hydration_water_stations",
+          "sentiment": "positive",
+          "evidence": "WS tiap 2.5 KM lengkap es semangka pisang"
+        },
+        {
+          "aspect": "race_atmosphere",
+          "sentiment": "positive",
+          "evidence": "Virgin Full Marathon pecah pol"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "threads",
+    "native_id": "th_pub_053",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "keiko_runner",
+    "is_official_post": false,
+    "text": "Rute 42K Tugu Muda Marathon 2026 steril hampir sepanjang jalan, cuma agak tricky di tanjakan Gombel/Candi pas KM 30 dan matahari udah terik.",
+    "published_at": "2026-04-26T13:05:00+07:00",
+    "url": "https://threads.example.com/keiko_runner/th_pub_053",
+    "likes_count": 265,
+    "replies_count": 24,
+    "reposts_count": 19,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "The 2026 42K route stayed well-sterilized almost all the way, only tricky on the KM 30 climb under the hot sun.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "route_sterilization",
+          "sentiment": "positive",
+          "evidence": "Rute 42K steril hampir sepanjang jalan"
+        },
+        {
+          "aspect": "race_atmosphere",
+          "sentiment": "neutral",
+          "evidence": "matahari udah terik"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_054",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "bimo_smg",
+    "is_official_post": false,
+    "text": "Semarang pagi ini macet di jalur lingkar karena penutupan 42K sampai jam 10.30, tapi salut petugas Dishub kali ini jauh lebih aktif ngarahin kendaraan.",
+    "published_at": "2026-04-26T10:15:00+07:00",
+    "url": "https://x.example.com/bimo_smg/x_pub_054",
+    "likes_count": 156,
+    "replies_count": 20,
+    "reposts_count": 14,
+    "demo_meta": {
+      "sentiment": "neutral",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "local_semarang_resident",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Semarang ring roads jammed this morning due to 42K closures until 10:30, though Dishub officers actively guided traffic much better this time.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "semarang_traffic_impact",
+          "sentiment": "negative",
+          "evidence": "macet di jalur lingkar"
+        },
+        {
+          "aspect": "marshals_safety_medical",
+          "sentiment": "positive",
+          "evidence": "Dishub aktif ngarahin kendaraan"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "facebook",
+    "native_id": "fa_pub_055",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "dian_pect",
+    "is_official_post": false,
+    "text": "Nemenin suami finish 42K di depan Lawang Sewu meriah banget! Ada live music, medali finisher-nya gede dan kokoh, bikin bangga.",
+    "published_at": "2026-04-26T14:40:00+07:00",
+    "url": "https://facebook.example.com/dian_pect/fa_pub_055",
+    "likes_count": 310,
+    "replies_count": 27,
+    "reposts_count": 18,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "spectator_general_public",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Cheering my husband's 42K finish in front of Lawang Sewu was so festive! Live music and a hefty, sturdy finisher medal.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "race_atmosphere",
+          "sentiment": "positive",
+          "evidence": "finish depan Lawang Sewu meriah live music"
+        },
+        {
+          "aspect": "jersey_medal",
+          "sentiment": "positive",
+          "evidence": "medali finisher gede dan kokoh"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "facebook",
+    "native_id": "fa_pub_056",
+    "parent_native_id": "fb_off_2026_post",
+    "post_type": "comment",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "hendra_fm42",
+    "is_official_post": false,
+    "text": "Link foto dan timing chip langsung beres dalam 24 jam! Dari TMM 2024 yang berantakan sampai TMM 2026 yang kelas nasional, transformasinya gila sih.",
+    "published_at": "2026-04-28T16:15:00+07:00",
+    "url": "https://facebook.example.com/hendra_fm42/fa_pub_056",
+    "likes_count": 490,
+    "replies_count": 41,
+    "reposts_count": 52,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "multi_year",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Photos and timing chip results ready within 24 hours! From messy TMM 2024 to national-class TMM 2026—what a transformation.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "event_management_comms",
+          "sentiment": "positive",
+          "evidence": "foto dan timing beres 24 jam, transformasi gila"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "facebook",
+    "native_id": "fa_pub_057",
+    "parent_native_id": "fb_off_2026_post",
+    "post_type": "comment",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "lia_10k",
+    "is_official_post": false,
+    "text": "Foto di Kota Lama cakep-cakep banget hasilnya, cuma jersey finisher 42K stok size M sempat habis pas pengambilan siang.",
+    "published_at": "2026-04-28T18:00:00+07:00",
+    "url": "https://facebook.example.com/lia_10k/fa_pub_057",
+    "likes_count": 105,
+    "replies_count": 14,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "neutral",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "The Kota Lama race photos turned out gorgeous, though 42K finisher tees in size M ran out for afternoon finishers.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "event_management_comms",
+          "sentiment": "positive",
+          "evidence": "Foto di Kota Lama cakep"
+        },
+        {
+          "aspect": "jersey_medal",
+          "sentiment": "negative",
+          "evidence": "jersey finisher size M habis"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_058",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "felix_pace",
+    "is_official_post": false,
+    "text": "TMM 2026 review: Full Marathon course was tough in the humidity, but ice sponges at every 2.5km WS and energetic Semarang cheering saved my legs!",
+    "published_at": "2026-04-27T11:00:00+07:00",
+    "url": "https://x.example.com/felix_pace/x_pub_058",
+    "likes_count": 225,
+    "replies_count": 17,
+    "reposts_count": 28,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "en",
+      "english_translation": "",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "hydration_water_stations",
+          "sentiment": "positive",
+          "evidence": "ice sponges at every 2.5km WS"
+        },
+        {
+          "aspect": "race_atmosphere",
+          "sentiment": "positive",
+          "evidence": "energetic Semarang cheering"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "threads",
+    "native_id": "th_pub_059",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "rivan_sarc",
+    "is_official_post": false,
+    "text": "Salut banget sama pelari 42K yang lewat KM 35 jam 9.30 pas jalan mulai dibuka separuh, berasa latihan agility menghindari mobil 👍",
+    "published_at": "2026-04-27T08:50:00+07:00",
+    "url": "https://threads.example.com/rivan_sarc/th_pub_059",
+    "likes_count": 290,
+    "replies_count": 34,
+    "reposts_count": 46,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": true,
+      "sarcasm_note": "Ironic 'salut banget' criticizing early road reopening forcing late 42K runners to dodge cars.",
+      "language": "id",
+      "english_translation": "Hats off to 42K runners passing KM 35 at 9:30 when roads half-reopened—felt like agility training dodging cars.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "route_sterilization",
+          "sentiment": "negative",
+          "evidence": "jalan dibuka separuh menghindari mobil"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "instagram",
+    "native_id": "in_pub_060",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "nova_sweeper",
+    "is_official_post": false,
+    "text": "Tim medis sama ambulans motor sepanjang rute 42K siaga banget, temenku kram di KM 33 langsung ditanganin dalam 1 menit.",
+    "published_at": "2026-04-27T15:20:00+07:00",
+    "url": "https://instagram.example.com/nova_sweeper/in_pub_060",
+    "likes_count": 345,
+    "replies_count": 19,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Medics and motorbike ambulances along the 42K course were super responsive—my friend cramping at KM 33 got treated within 1 minute.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "marshals_safety_medical",
+          "sentiment": "positive",
+          "evidence": "ambulans motor siaga, kram ditanganin 1 menit"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "threads",
+    "native_id": "th_pub_061",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "yanto_veteran",
+    "is_official_post": false,
+    "text": "Nggak nyangka dulu TMM 2024 air WS sampai habis dan pada nyasar, sekarang di 2026 udah rapi banget standar event besar.",
+    "published_at": "2026-04-29T19:40:00+07:00",
+    "url": "https://threads.example.com/yanto_veteran/th_pub_061",
+    "likes_count": 312,
+    "replies_count": 29,
+    "reposts_count": 41,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "multi_year",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Hard to believe TMM 2024 ran out of water and had lost runners, whereas 2026 is now polished to major-race standards.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "hydration_water_stations",
+          "sentiment": "positive",
+          "evidence": "2026 rapi banget vs 2024 habis"
+        },
+        {
+          "aspect": "route_sterilization",
+          "sentiment": "positive",
+          "evidence": "dulu nyasar sekarang rapi"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_062",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "rina_semarang_loc",
+    "is_official_post": false,
+    "text": "Jujur sebagai warga Semarang tiap April udah siapin rute alternatif pas Tugu Muda Marathon, tapi mohon jam steril jalan maksimal jam 9.30 aja lah.",
+    "published_at": "2026-04-28T09:10:00+07:00",
+    "url": "https://x.example.com/rina_semarang_loc/x_pub_062",
+    "likes_count": 178,
+    "replies_count": 23,
+    "reposts_count": 19,
+    "demo_meta": {
+      "sentiment": "neutral",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "local_semarang_resident",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Honestly as a Semarang local I prepare detour routes every April for TMM, though please cap road closures by 9:30 AM.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "semarang_traffic_impact",
+          "sentiment": "negative",
+          "evidence": "jam steril jalan maksimal jam 9.30"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "instagram",
+    "native_id": "in_pub_063",
+    "parent_native_id": "ig_off_2027_save_date",
+    "post_type": "comment",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "alvin_42k",
+    "is_official_post": false,
+    "text": "Gaspol TMM 2027! Tahun 2026 kemarin pecah banget, siap balik lagi ke Semarang buat sub-4 FM!",
+    "published_at": "2026-09-15T10:35:00+07:00",
+    "url": "https://instagram.example.com/alvin_42k/in_pub_063",
+    "likes_count": 245,
+    "replies_count": 18,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2027",
+      "discussed_phase": "registration",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Let's go TMM 2027! 2026 was amazing, ready to return to Semarang for a sub-4 FM!",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "race_atmosphere",
+          "sentiment": "positive",
+          "evidence": "2026 pecah siap balik lagi 2027"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "instagram",
+    "native_id": "in_pub_064",
+    "parent_native_id": "ig_off_2027_save_date",
+    "post_type": "comment",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "sinta_runner",
+    "is_official_post": false,
+    "text": "Min kapan pendaftaran TMM 2027 dibuka? Tolong kapasitas slot 10K sama 21K ditambah biar nggak cepet sold out pas war tiket.",
+    "published_at": "2026-09-15T12:15:00+07:00",
+    "url": "https://instagram.example.com/sinta_runner/in_pub_064",
+    "likes_count": 180,
+    "replies_count": 21,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "neutral",
+      "confidence": 0.93,
+      "discussed_edition": "2027",
+      "discussed_phase": "registration",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Admin when does TMM 2027 registration open? Please expand 10K and 21K slots so ticket war doesn't sell out too fast.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "registration_website",
+          "sentiment": "neutral",
+          "evidence": "kapasitas slot ditambah biar nggak cepet sold out"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "threads",
+    "native_id": "th_pub_065",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "bagas_jkt",
+    "is_official_post": false,
+    "text": "Lagi nyusun kalender lari 2027, Tugu Muda Marathon April 2027 wajib masuk wishlist sih setelah lihat review positif 2025-2026.",
+    "published_at": "2026-10-04T20:00:00+07:00",
+    "url": "https://threads.example.com/bagas_jkt/th_pub_065",
+    "likes_count": 134,
+    "replies_count": 11,
+    "reposts_count": 12,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2027",
+      "discussed_phase": "registration",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Planning my 2027 race calendar—Tugu Muda Marathon in April 2027 is a must-join after seeing positive 2025-2026 reviews.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "race_atmosphere",
+          "sentiment": "positive",
+          "evidence": "wajib masuk wishlist"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_066",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "denis_budget",
+    "is_official_post": false,
+    "text": "Semoga harga tiket TMM 2027 nggak ikutan meroket kayak marathon lain, masih ramah kantong pelari daerah ya min.",
+    "published_at": "2026-10-18T15:40:00+07:00",
+    "url": "https://x.example.com/denis_budget/x_pub_066",
+    "likes_count": 162,
+    "replies_count": 19,
+    "reposts_count": 21,
+    "demo_meta": {
+      "sentiment": "neutral",
+      "confidence": 0.93,
+      "discussed_edition": "2027",
+      "discussed_phase": "registration",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Hope TMM 2027 ticket prices don't skyrocket like other marathons and stay affordable for regional runners.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "registration_website",
+          "sentiment": "neutral",
+          "evidence": "harga tiket nggak meroket ramah kantong"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "facebook",
+    "native_id": "fa_pub_067",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "semarang_commuter_id",
+    "is_official_post": false,
+    "text": "Udah mulai promo TMM 2027 nih, tolong dari sekarang koordinasi matang sama Dishub biar rekayasa lalu lintas April nanti nggak bikin warga kejebak macet lagi.",
+    "published_at": "2026-11-02T09:15:00+07:00",
+    "url": "https://facebook.example.com/semarang_commuter_id/fa_pub_067",
+    "likes_count": 204,
+    "replies_count": 37,
+    "reposts_count": 25,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2027",
+      "discussed_phase": "registration",
+      "stakeholder_role": "local_semarang_resident",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "TMM 2027 promos are already starting—please coordinate early with Dishub so April's traffic diversions don't trap residents in gridlock again.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "semarang_traffic_impact",
+          "sentiment": "negative",
+          "evidence": "biar rekayasa lalu lintas nggak bikin macet"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "threads",
+    "native_id": "th_pub_068",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "naufal_pace",
+    "is_official_post": false,
+    "text": "Kalau TMM 2027 start 42K dimajuin jam 04.00 WIB kayaknya lebih adem dan jalan utama bisa dibuka lebih cepat buat warga Semarang.",
+    "published_at": "2026-11-12T17:20:00+07:00",
+    "url": "https://threads.example.com/naufal_pace/th_pub_068",
+    "likes_count": 198,
+    "replies_count": 26,
+    "reposts_count": 17,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2027",
+      "discussed_phase": "registration",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Moving the TMM 2027 42K start to 04:00 WIB would keep it cooler and reopen main roads sooner for Semarang residents.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "race_atmosphere",
+          "sentiment": "positive",
+          "evidence": "start 04.00 WIB lebih adem"
+        },
+        {
+          "aspect": "semarang_traffic_impact",
+          "sentiment": "positive",
+          "evidence": "jalan dibuka lebih cepat buat warga"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_069",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "kiki_tmm24",
+    "is_official_post": false,
+    "text": "Dulu pas TMM 2024 kapok banget, tapi liat progres 2026 jadi kepikiran daftar 2027. Semoga server registrasi aman pas buka nanti.",
+    "published_at": "2026-11-19T21:10:00+07:00",
+    "url": "https://x.example.com/kiki_tmm24/x_pub_069",
+    "likes_count": 145,
+    "replies_count": 14,
+    "reposts_count": 10,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2027",
+      "discussed_phase": "registration",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Got burned at TMM 2024, yet seeing 2026's progress makes me consider signing up for 2027. Hope registration servers hold up!",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "registration_website",
+          "sentiment": "neutral",
+          "evidence": "Semoga server registrasi aman"
+        },
+        {
+          "aspect": "event_management_comms",
+          "sentiment": "positive",
+          "evidence": "progres 2026 bagus"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "facebook",
+    "native_id": "fa_pub_070",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "komunitas_lari_semarang",
+    "is_official_post": false,
+    "text": "Tips RPC TMM 2024: datang pagi jam 9 aja lur, kemarin siang antriannya luar biasa penuh sampai parkiran.",
+    "published_at": "2024-05-17T20:10:00+07:00",
+    "url": "https://facebook.example.com/komunitas_lari_semarang/fa_pub_070",
+    "likes_count": 130,
+    "replies_count": 21,
+    "reposts_count": 14,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "racepack_collection",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "jv",
+      "english_translation": "TMM 2024 RPC tip: come at 9 AM folks, yesterday afternoon the queue overflowed out to the parking lot.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "racepack_collection",
+          "sentiment": "negative",
+          "evidence": "antriannya penuh sampai parkiran"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "instagram",
+    "native_id": "in_pub_071",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "farah_10k",
+    "is_official_post": false,
+    "text": "Kaos finisher nggak dapet buat 10K ya? Di IG kok infonya abu-abu waktu pendaftaran awal.",
+    "published_at": "2024-03-10T13:20:00+07:00",
+    "url": "https://instagram.example.com/farah_10k/in_pub_071",
+    "likes_count": 74,
+    "replies_count": 15,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "registration",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Do 10K runners not get a finisher tee? IG info during early registration was pretty ambiguous.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "jersey_medal",
+          "sentiment": "negative",
+          "evidence": "kaos finisher nggak dapet buat 10K"
+        },
+        {
+          "aspect": "event_management_comms",
+          "sentiment": "negative",
+          "evidence": "infonya abu-abu"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "threads",
+    "native_id": "th_pub_072",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "rudi_pacer",
+    "is_official_post": false,
+    "text": "Kualitas bahan jersey 2025 makin oke sih, jahitan rapi dan nggak gampang lecet pas kena keringat jauh.",
+    "published_at": "2025-04-14T08:50:00+07:00",
+    "url": "https://threads.example.com/rudi_pacer/th_pub_072",
+    "likes_count": 86,
+    "replies_count": 7,
+    "reposts_count": 4,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2025",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "2025 jersey fabric quality got much better—clean stitching and zero chafing during long sweaty miles.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "jersey_medal",
+          "sentiment": "positive",
+          "evidence": "bahan jersey oke jahitan rapi"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_073",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "wulan_runner",
+    "is_official_post": false,
+    "text": "Serius nanya, ada yang punya info refund TMM 2024 yang batal karena sistem error dobel transfer? Admin DM nggak dibales-bales.",
+    "published_at": "2024-06-02T14:30:00+07:00",
+    "url": "https://x.example.com/wulan_runner/x_pub_073",
+    "likes_count": 210,
+    "replies_count": 38,
+    "reposts_count": 29,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Seriously asking—anyone got updates on TMM 2024 refunds for duplicate transfer errors? Admin isn't replying to DMs.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "event_management_comms",
+          "sentiment": "negative",
+          "evidence": "refund dobel transfer DM nggak dibales"
+        },
+        {
+          "aspect": "registration_website",
+          "sentiment": "negative",
+          "evidence": "sistem error dobel transfer"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "facebook",
+    "native_id": "fa_pub_074",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "tono_5k",
+    "is_official_post": false,
+    "text": "Suasana start di depan Balaikota/Tugu Muda subuh tadi keren banget! Drum band sama tarian lokalnya bikin semangat.",
+    "published_at": "2025-04-13T10:15:00+07:00",
+    "url": "https://facebook.example.com/tono_5k/fa_pub_074",
+    "likes_count": 172,
+    "replies_count": 14,
+    "reposts_count": 12,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2025",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "spectator_general_public",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Start-line atmosphere in front of Tugu Muda this dawn was awesome! Marching band and local dancers boosted the energy.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "race_atmosphere",
+          "sentiment": "positive",
+          "evidence": "start di Tugu Muda keren drum band tarian lokal"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "instagram",
+    "native_id": "in_pub_075",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "hadi_medical",
+    "is_official_post": false,
+    "text": "Apresiasi buat tim medis dan PMI yang siap siaga di titik KM 16 & 19 pas 2025, beda jauh sama edisi perdana.",
+    "published_at": "2025-04-14T16:40:00+07:00",
+    "url": "https://instagram.example.com/hadi_medical/in_pub_075",
+    "likes_count": 155,
+    "replies_count": 11,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2025",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Kudos to the medical team and Red Cross stationed at KM 16 & 19 in 2025, vastly better than the inaugural edition.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "marshals_safety_medical",
+          "sentiment": "positive",
+          "evidence": "tim medis PMI siap siaga"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_076",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "citra_21k",
+    "is_official_post": false,
+    "text": "Cut off time 21K 3.5 jam di TMM 2025 pas lah buat pelari santai, sweeper-nya juga ramah nggak bikin panik.",
+    "published_at": "2025-04-14T10:05:00+07:00",
+    "url": "https://x.example.com/citra_21k/x_pub_076",
+    "likes_count": 92,
+    "replies_count": 9,
+    "reposts_count": 7,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2025",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "The 3.5-hour 21K cut-off time at TMM 2025 felt fair for casual runners, and sweepers were friendly without rushing people.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "marshals_safety_medical",
+          "sentiment": "positive",
+          "evidence": "COT pas sweeper ramah"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "threads",
+    "native_id": "th_pub_077",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "ivan_traffic",
+    "is_official_post": false,
+    "text": "Minggu pagi mau lari pagi CFD di Simpang Lima ternyata bentrok sama rute TMM 2025, agak bingung jalur pejalan kakinya.",
+    "published_at": "2025-04-13T09:05:00+07:00",
+    "url": "https://threads.example.com/ivan_traffic/th_pub_077",
+    "likes_count": 54,
+    "replies_count": 8,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "neutral",
+      "confidence": 0.93,
+      "discussed_edition": "2025",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "spectator_general_public",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Went for Sunday Car Free Day jogging at Simpang Lima and ran into the TMM 2025 course—pedestrian crossings were slightly confusing.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "semarang_traffic_impact",
+          "sentiment": "neutral",
+          "evidence": "CFD Simpang Lima bentrok rute"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "facebook",
+    "native_id": "fa_pub_078",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "sugiarto_smg",
+    "is_official_post": false,
+    "text": "Macetnya sampai daerah Peterongan sama MT Haryono jam 8 pagi. Tolong tahun 2026 jalur angkutan umum dikasih lajur khusus pas event.",
+    "published_at": "2025-04-13T11:10:00+07:00",
+    "url": "https://facebook.example.com/sugiarto_smg/fa_pub_078",
+    "likes_count": 189,
+    "replies_count": 31,
+    "reposts_count": 16,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2025",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "local_semarang_resident",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Traffic backed up to Peterongan and MT Haryono at 8 AM. Please give public transit a dedicated lane during the 2026 event.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "semarang_traffic_impact",
+          "sentiment": "negative",
+          "evidence": "Macet sampai Peterongan MT Haryono"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "instagram",
+    "native_id": "in_pub_079",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "dara_2026_10k",
+    "is_official_post": false,
+    "text": "Medali TMM 2026 yang desain Tugu Muda 3D keren banget woy! Berat dan detailnya mewah buat dikoleksi.",
+    "published_at": "2026-04-26T15:10:00+07:00",
+    "url": "https://instagram.example.com/dara_2026_10k/in_pub_079",
+    "likes_count": 485,
+    "replies_count": 39,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "The 3D Tugu Muda medal design for TMM 2026 is sick! Heavy, detailed, and worth collecting.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "jersey_medal",
+          "sentiment": "positive",
+          "evidence": "Medali 3D keren berat mewah"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_080",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "gilang_42k",
+    "is_official_post": false,
+    "text": "Air di WS KM 38 tetep dingin pake es batu! Jujur penyelamat hidup banget buat pelari Full Marathon yang udah kepanasan.",
+    "published_at": "2026-04-26T11:45:00+07:00",
+    "url": "https://x.example.com/gilang_42k/x_pub_080",
+    "likes_count": 360,
+    "replies_count": 24,
+    "reposts_count": 42,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Water at KM 38 WS was still ice-cold! Honestly a lifesaver for Full Marathoners battling the late-morning heat.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "hydration_water_stations",
+          "sentiment": "positive",
+          "evidence": "Air WS KM 38 tetap dingin pakai es batu"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "threads",
+    "native_id": "th_pub_081",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "nadia_semarang",
+    "is_official_post": false,
+    "text": "Pengambilan racepack TMM 2026 bisa diwakilkan dengan surat kuasa digital bikin gampang banget buat pelari luar kota yang datang Sabtu malam.",
+    "published_at": "2026-04-24T19:00:00+07:00",
+    "url": "https://threads.example.com/nadia_semarang/th_pub_081",
+    "likes_count": 140,
+    "replies_count": 12,
+    "reposts_count": 8,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "racepack_collection",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Allowing digital proxy letters for TMM 2026 RPC made it super convenient for out-of-town runners arriving Saturday night.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "racepack_collection",
+          "sentiment": "positive",
+          "evidence": "bisa diwakilkan surat kuasa digital gampang"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "facebook",
+    "native_id": "fa_pub_082",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "agung_jkt",
+    "is_official_post": false,
+    "text": "Ikut TMM 2026 42K dari Jakarta naik kereta, puas pol sama penanda KM yang jelas tiap kilometer dan marshal yang aktif kasih semangat.",
+    "published_at": "2026-04-27T14:20:00+07:00",
+    "url": "https://facebook.example.com/agung_jkt/fa_pub_082",
+    "likes_count": 235,
+    "replies_count": 18,
+    "reposts_count": 14,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "mixed",
+      "english_translation": "Took the train from Jakarta for TMM 2026 42K—super satisfied with clear KM markers every kilometer and encouraging marshals.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "route_sterilization",
+          "sentiment": "positive",
+          "evidence": "penanda KM jelas tiap kilometer"
+        },
+        {
+          "aspect": "marshals_safety_medical",
+          "sentiment": "positive",
+          "evidence": "marshal aktif kasih semangat"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_083",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "yoga_kritik",
+    "is_official_post": false,
+    "text": "Satu catatan buat TMM 2026: portal registrasi pas ganti kategori dari 21K ke 42K agak ribet proses verifikasinya dan admin lambat balas email.",
+    "published_at": "2026-03-05T14:15:00+07:00",
+    "url": "https://x.example.com/yoga_kritik/x_pub_083",
+    "likes_count": 79,
+    "replies_count": 12,
+    "reposts_count": 6,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "registration",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "One note for TMM 2026: upgrading category from 21K to 42K on the registration portal was clunky and email support was slow.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "registration_website",
+          "sentiment": "negative",
+          "evidence": "ganti kategori agak ribet"
+        },
+        {
+          "aspect": "event_management_comms",
+          "sentiment": "negative",
+          "evidence": "admin lambat balas email"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "threads",
+    "native_id": "th_pub_084",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "rina_spectator",
+    "is_official_post": false,
+    "text": "Sebagai warga Semarang yang nonton di Kota Lama pagi ini, bangga lihat acara sebesar TMM 2026 berjalan tertib dan bersih tanpa sampah cup berserakan.",
+    "published_at": "2026-04-26T13:45:00+07:00",
+    "url": "https://threads.example.com/rina_spectator/th_pub_084",
+    "likes_count": 288,
+    "replies_count": 22,
+    "reposts_count": 29,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "spectator_general_public",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "As a Semarang resident watching at Kota Lama this morning, proud to see TMM 2026 run cleanly with no scattered water cups.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "race_atmosphere",
+          "sentiment": "positive",
+          "evidence": "bangga lihat acara tertib bersih"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "instagram",
+    "native_id": "in_pub_085",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "faisal_5k",
+    "is_official_post": false,
+    "text": "Gokil sih TMM 2026! Pertama kali ikut race di Semarang langsung jatuh cinta sama rute Kota Lama-nya.",
+    "published_at": "2026-04-26T16:10:00+07:00",
+    "url": "https://instagram.example.com/faisal_5k/in_pub_085",
+    "likes_count": 192,
+    "replies_count": 11,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "TMM 2026 was insane! First time racing in Semarang and immediately fell in love with the Kota Lama route.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "route_sterilization",
+          "sentiment": "positive",
+          "evidence": "jatuh cinta sama rute Kota Lama"
+        },
+        {
+          "aspect": "race_atmosphere",
+          "sentiment": "positive",
+          "evidence": "Gokil sih TMM 2026"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_086",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "hendra_24_sarc",
+    "is_official_post": false,
+    "text": "Terima kasih panitia TMM 2024 udah ngasih pengalaman trail dadakan gara-gara marka rute ilang di KM 11, luar biasa inovatif 👍",
+    "published_at": "2024-05-19T10:30:00+07:00",
+    "url": "https://x.example.com/hendra_24_sarc/x_pub_086",
+    "likes_count": 410,
+    "replies_count": 44,
+    "reposts_count": 87,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": true,
+      "sarcasm_note": "Ironic 'terima kasih / luar biasa inovatif' mocking missing route signs at KM 11.",
+      "language": "id",
+      "english_translation": "Thanks TMM 2024 organizers for giving us an impromptu trail run when route markers vanished at KM 11—truly innovative.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "route_sterilization",
+          "sentiment": "negative",
+          "evidence": "marka rute ilang di KM 11"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "threads",
+    "native_id": "th_pub_087",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "wulan_24_sarc",
+    "is_official_post": false,
+    "text": "Hebat banget Tugu Muda Marathon 2024, daftar bayar mahal-mahal dapet bonus antre RPC 2 jam plus kehabisan pisang di finish 🎉",
+    "published_at": "2024-05-20T09:45:00+07:00",
+    "url": "https://threads.example.com/wulan_24_sarc/th_pub_087",
+    "likes_count": 275,
+    "replies_count": 32,
+    "reposts_count": 49,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": true,
+      "sarcasm_note": "Sarcastic 'hebat banget / bonus' contrasting high entry fee with 2h queue and empty finish snacks.",
+      "language": "id",
+      "english_translation": "So impressive TMM 2024—paid a hefty fee for the bonus of a 2-hour RPC line and no bananas left at the finish.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "registration_website",
+          "sentiment": "negative",
+          "evidence": "bayar mahal-mahal"
+        },
+        {
+          "aspect": "racepack_collection",
+          "sentiment": "negative",
+          "evidence": "antre RPC 2 jam"
+        },
+        {
+          "aspect": "hydration_water_stations",
+          "sentiment": "negative",
+          "evidence": "kehabisan pisang di finish"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "facebook",
+    "native_id": "fa_pub_088",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "suryo_smg",
+    "is_official_post": false,
+    "text": "Panitia TMM 2026 udah pasang spanduk info tutup jalan di beberapa titik strategis sejak Senin, lumayan membantu warga antisipasi.",
+    "published_at": "2026-04-22T11:30:00+07:00",
+    "url": "https://facebook.example.com/suryo_smg/fa_pub_088",
+    "likes_count": 134,
+    "replies_count": 15,
+    "reposts_count": 18,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "registration",
+      "stakeholder_role": "local_semarang_resident",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "TMM 2026 organizers put up road-closure banners at key intersections since Monday, quite helpful for locals to plan ahead.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "event_management_comms",
+          "sentiment": "positive",
+          "evidence": "pasang spanduk info sejak Senin"
+        },
+        {
+          "aspect": "semarang_traffic_impact",
+          "sentiment": "positive",
+          "evidence": "membantu warga antisipasi"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "instagram",
+    "native_id": "in_pub_089",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "tania_2025",
+    "is_official_post": false,
+    "text": "Booth foto sama fisioterapi pasca finish TMM 2025 beneran ngebantu recovery setelah HM, nggak sekadar formalitas.",
+    "published_at": "2025-04-14T13:15:00+07:00",
+    "url": "https://instagram.example.com/tania_2025/in_pub_089",
+    "likes_count": 168,
+    "replies_count": 10,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2025",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "The post-finish physio and photo booths at TMM 2025 genuinely helped HM recovery, not just a token setup.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "marshals_safety_medical",
+          "sentiment": "positive",
+          "evidence": "fisioterapi ngebantu recovery"
+        },
+        {
+          "aspect": "race_atmosphere",
+          "sentiment": "positive",
+          "evidence": "Booth foto"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_090",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "rafi_2026",
+    "is_official_post": false,
+    "text": "Masih ada sedikit kemacetan di exit tol Jatingaleh pas pagi hari TMM 2026 karena pelari 42K masih melintas, tapi cepat terurai jam 10.",
+    "published_at": "2026-04-26T12:50:00+07:00",
+    "url": "https://x.example.com/rafi_2026/x_pub_090",
+    "likes_count": 88,
+    "replies_count": 11,
+    "reposts_count": 7,
+    "demo_meta": {
+      "sentiment": "neutral",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "local_semarang_resident",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Still had brief congestion at Jatingaleh toll exit on TMM 2026 morning as 42K runners passed, though it cleared quickly by 10 AM.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "semarang_traffic_impact",
+          "sentiment": "neutral",
+          "evidence": "kemacetan di exit tol Jatingaleh cepat terurai"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "threads",
+    "native_id": "th_pub_091",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "angga_2027",
+    "is_official_post": false,
+    "text": "Kalau TMM 2027 rutenya tetep lewat Kota Lama dan Lawang Sewu sambil dijaga sterilisasinya kayak 2026, pasti makin banyak pelari luar pulau datang.",
+    "published_at": "2026-10-29T18:10:00+07:00",
+    "url": "https://threads.example.com/angga_2027/th_pub_091",
+    "likes_count": 119,
+    "replies_count": 9,
+    "reposts_count": 11,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2027",
+      "discussed_phase": "registration",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "If TMM 2027 keeps the Kota Lama & Lawang Sewu route with 2026's sterilization quality, even more outer-island runners will come.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "route_sterilization",
+          "sentiment": "positive",
+          "evidence": "rute Kota Lama Lawang Sewu steril"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "facebook",
+    "native_id": "fa_pub_092",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "hendra_2027",
+    "is_official_post": false,
+    "text": "Info dari komunitas lari Semarang, TMM 2027 bakal nambah kuota pacer resmi dan zona cheering sekolah-sekolah biar makin meriah.",
+    "published_at": "2026-11-15T10:30:00+07:00",
+    "url": "https://facebook.example.com/hendra_2027/fa_pub_092",
+    "likes_count": 164,
+    "replies_count": 22,
+    "reposts_count": 19,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2027",
+      "discussed_phase": "registration",
+      "stakeholder_role": "spectator_general_public",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Word from Semarang running clubs is TMM 2027 will add official pacers and school cheering zones to boost the vibe.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "race_atmosphere",
+          "sentiment": "positive",
+          "evidence": "kuota pacer dan zona cheering sekolah"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "instagram",
+    "native_id": "in_pub_093",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "luki_2024_reg",
+    "is_official_post": false,
+    "text": "Udah bayar VA tapi status di web TMM 2024 masih pending 2 hari, CS WA cuma centang satu. Tolong dibenahi min.",
+    "published_at": "2024-03-04T15:40:00+07:00",
+    "url": "https://instagram.example.com/luki_2024_reg/in_pub_093",
+    "likes_count": 198,
+    "replies_count": 34,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "registration",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Paid via VA but status on TMM 2024 web stayed pending 2 days and WhatsApp support isn't delivering. Please fix this.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "registration_website",
+          "sentiment": "negative",
+          "evidence": "bayar VA status pending 2 hari"
+        },
+        {
+          "aspect": "event_management_comms",
+          "sentiment": "negative",
+          "evidence": "CS WA centang satu"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_094",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "dewi_2025_rpc",
+    "is_official_post": false,
+    "text": "RPC TMM 2025 lancar banget, cuma lokasi parkir mobil di sekitar venue agak penuh pas Sabtu siang.",
+    "published_at": "2025-04-12T15:20:00+07:00",
+    "url": "https://x.example.com/dewi_2025_rpc/x_pub_094",
+    "likes_count": 67,
+    "replies_count": 6,
+    "reposts_count": 3,
+    "demo_meta": {
+      "sentiment": "neutral",
+      "confidence": 0.93,
+      "discussed_edition": "2025",
+      "discussed_phase": "racepack_collection",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "TMM 2025 RPC was super smooth, though car parking around the venue got tight on Saturday afternoon.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "racepack_collection",
+          "sentiment": "positive",
+          "evidence": "RPC lancar banget"
+        },
+        {
+          "aspect": "semarang_traffic_impact",
+          "sentiment": "neutral",
+          "evidence": "parkir mobil sekitar venue penuh"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "threads",
+    "native_id": "th_pub_095",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "eko_2026_med",
+    "is_official_post": false,
+    "text": "Medali TMM 2026 versi 42K ada spinner-nya lucu dan kokoh, jadi motivasi ekstra buat tembus finis sebelum COT.",
+    "published_at": "2026-04-27T17:15:00+07:00",
+    "url": "https://threads.example.com/eko_2026_med/th_pub_095",
+    "likes_count": 220,
+    "replies_count": 18,
+    "reposts_count": 14,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "The 2026 42K medal has a sturdy spinning centerpiece—extra motivation to beat the COT!",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "jersey_medal",
+          "sentiment": "positive",
+          "evidence": "Medali 42K ada spinner kokoh"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "facebook",
+    "native_id": "fa_pub_096",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "anton_2024",
+    "is_official_post": false,
+    "text": "Panitia Tugu Muda Marathon 2024 kayaknya kurang pengalaman ngurus ribuan peserta, semoga ini jadi pelajaran mahal biar nggak terulang.",
+    "published_at": "2024-05-21T19:00:00+07:00",
+    "url": "https://facebook.example.com/anton_2024/fa_pub_096",
+    "likes_count": 145,
+    "replies_count": 22,
+    "reposts_count": 13,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "spectator_general_public",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "TMM 2024 organizers seemed inexperienced handling thousands of participants; hope this expensive lesson isn't repeated.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "event_management_comms",
+          "sentiment": "negative",
+          "evidence": "kurang pengalaman ngurus ribuan peserta"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "instagram",
+    "native_id": "in_pub_097",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "bunga_2025",
+    "is_official_post": false,
+    "text": "Terima kasih marshals di Jl. Pemuda yang kasih semprotan air dingin pas kilometer 17, seger pol!",
+    "published_at": "2025-04-13T13:10:00+07:00",
+    "url": "https://instagram.example.com/bunga_2025/in_pub_097",
+    "likes_count": 210,
+    "replies_count": 15,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2025",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "mixed",
+      "english_translation": "Thanks to marshals on Jl. Pemuda spraying cold water at KM 17—so refreshing!",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "marshals_safety_medical",
+          "sentiment": "positive",
+          "evidence": "marshals kasih semprotan air dingin"
+        },
+        {
+          "aspect": "hydration_water_stations",
+          "sentiment": "positive",
+          "evidence": "semprotan air dingin seger"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_098",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "satrio_2026",
+    "is_official_post": false,
+    "text": "Sempet khawatir panas April di Semarang pas 42K, tapi karena WS rapet tiap 2.5km dan ada buah dingin jadi aman sampai garis finis!",
+    "published_at": "2026-04-26T14:55:00+07:00",
+    "url": "https://x.example.com/satrio_2026/x_pub_098",
+    "likes_count": 178,
+    "replies_count": 12,
+    "reposts_count": 15,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Was worried about Semarang's April heat during the 42K, but tight 2.5km WS spacing and chilled fruit got me safely to the finish!",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "hydration_water_stations",
+          "sentiment": "positive",
+          "evidence": "WS rapet tiap 2.5km ada buah dingin"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "threads",
+    "native_id": "th_pub_099",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "melati_2026",
+    "is_official_post": false,
+    "text": "Sayang banget di area finish TMM 2026 antrean ngambil refreshment box agak numpuk sekitar jam 9, perlu dipecah beberapa jalur tahun depan.",
+    "published_at": "2026-04-26T15:40:00+07:00",
+    "url": "https://threads.example.com/melati_2026/th_pub_099",
+    "likes_count": 82,
+    "replies_count": 9,
+    "reposts_count": 4,
+    "demo_meta": {
+      "sentiment": "neutral",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Minor gripe at TMM 2026 finish: refreshment box pickup backed up around 9 AM—needs multiple lanes next year.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "event_management_comms",
+          "sentiment": "neutral",
+          "evidence": "antrean refreshment box numpuk jam 9"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "facebook",
+    "native_id": "fa_pub_100",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "tri_warga_kota",
+    "is_official_post": false,
+    "text": "Kalau boleh usul untuk TMM 2027, warga yang rumahnya di dalam loop rute dikasih stiker izin lewat darurat atau info jam buka tutup yang lebih rinci per ruas.",
+    "published_at": "2026-11-21T13:00:00+07:00",
+    "url": "https://facebook.example.com/tri_warga_kota/fa_pub_100",
+    "likes_count": 268,
+    "replies_count": 34,
+    "reposts_count": 41,
+    "demo_meta": {
+      "sentiment": "neutral",
+      "confidence": 0.93,
+      "discussed_edition": "2027",
+      "discussed_phase": "registration",
+      "stakeholder_role": "local_semarang_resident",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Suggestion for TMM 2027: give residents inside the course loop emergency pass stickers or street-by-street reopening schedules.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "semarang_traffic_impact",
+          "sentiment": "neutral",
+          "evidence": "stiker izin darurat info rinci per ruas"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "instagram",
+    "native_id": "in_pub_101",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "ryan_42k_sub3",
+    "is_official_post": false,
+    "text": "Course certification & distance accuracy on my GPS watch matched 42.3km cleanly at TMM 2026. Solid pacing support!",
+    "published_at": "2026-04-28T08:30:00+07:00",
+    "url": "https://instagram.example.com/ryan_42k_sub3/in_pub_101",
+    "likes_count": 190,
+    "replies_count": 14,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "en",
+      "english_translation": "",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "route_sterilization",
+          "sentiment": "positive",
+          "evidence": "distance accuracy matched 42.3km cleanly"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_102",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "doni_2025_sarc",
+    "is_official_post": false,
+    "text": "Lucu juga ya pas daftar 2025 jersey size L tapi pas diambil ukurannya rasa M semua, apakah panitia lagi diet massal buat pelari? 😅",
+    "published_at": "2025-04-12T16:30:00+07:00",
+    "url": "https://x.example.com/doni_2025_sarc/x_pub_102",
+    "likes_count": 148,
+    "replies_count": 19,
+    "reposts_count": 16,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2025",
+      "discussed_phase": "racepack_collection",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": true,
+      "sarcasm_note": "Playful sarcasm ('diet massal') criticizing undersized jerseys.",
+      "language": "id",
+      "english_translation": "Funny how I registered for a 2025 size L jersey yet it fits like an M—are organizers putting runners on a mass diet?",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "jersey_medal",
+          "sentiment": "negative",
+          "evidence": "size L rasanya ukuran M"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "threads",
+    "native_id": "th_pub_103",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "ayu_semarang",
+    "is_official_post": false,
+    "text": "Seneng banget tiap ada Tugu Muda Marathon hotel di Semarang penuh dan kuliner pagi ikutan laris manis!",
+    "published_at": "2026-04-27T10:20:00+07:00",
+    "url": "https://threads.example.com/ayu_semarang/th_pub_103",
+    "likes_count": 175,
+    "replies_count": 12,
+    "reposts_count": 15,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "spectator_general_public",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Love how every Tugu Muda Marathon fills up Semarang hotels and brings brisk morning business to local food stalls!",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "race_atmosphere",
+          "sentiment": "positive",
+          "evidence": "hotel penuh kuliner laris manis"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "facebook",
+    "native_id": "fa_pub_104",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "indra_2024_late",
+    "is_official_post": false,
+    "text": "Baru sempat evaluasi TMM 2024: masalah terbesar bukan cuma air habis tapi komunikasi krisis admin yang sempat matiin kolom komentar IG.",
+    "published_at": "2024-05-25T11:45:00+07:00",
+    "url": "https://facebook.example.com/indra_2024_late/fa_pub_104",
+    "likes_count": 395,
+    "replies_count": 52,
+    "reposts_count": 48,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Delayed TMM 2024 take: the biggest issue wasn't just running out of water, but crisis comms briefly disabling IG comments.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "event_management_comms",
+          "sentiment": "negative",
+          "evidence": "sempat matiin kolom komentar IG"
+        },
+        {
+          "aspect": "hydration_water_stations",
+          "sentiment": "negative",
+          "evidence": "air habis"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "instagram",
+    "native_id": "in_pub_105",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "fariz_2027",
+    "is_official_post": false,
+    "text": "Semoga jersey TMM 2027 desainnya angkat motif batik Semarangan lagi tapi bahan tetep ringan kayak edisi 2026.",
+    "published_at": "2026-10-08T19:15:00+07:00",
+    "url": "https://instagram.example.com/fariz_2027/in_pub_105",
+    "likes_count": 230,
+    "replies_count": 19,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2027",
+      "discussed_phase": "registration",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Hope TMM 2027 jersey brings back Semarangan batik motifs while keeping the lightweight 2026 fabric.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "jersey_medal",
+          "sentiment": "positive",
+          "evidence": "desain batik Semarangan bahan ringan 2026"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_106",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "nabila_2025",
+    "is_official_post": false,
+    "text": "TMM 2025 start wave-nya rapih banget dibagi per pace, jadi nggak numpuk pas 1 kilometer pertama keluar gerbang.",
+    "published_at": "2025-04-13T11:50:00+07:00",
+    "url": "https://x.example.com/nabila_2025/x_pub_106",
+    "likes_count": 140,
+    "replies_count": 10,
+    "reposts_count": 12,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2025",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "TMM 2025 start waves were well-separated by pace, preventing bottlenecks during the first kilometer.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "route_sterilization",
+          "sentiment": "positive",
+          "evidence": "start wave rapih nggak numpuk"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "threads",
+    "native_id": "th_pub_107",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "bintang_2026",
+    "is_official_post": false,
+    "text": "Gila sih perkembangan TMM dari 2024 ke 2025 terus 2026. Beneran bukti EO bisa belajar dari kesalahan kalau mau dengar masukan pelari.",
+    "published_at": "2026-04-30T21:00:00+07:00",
+    "url": "https://threads.example.com/bintang_2026/th_pub_107",
+    "likes_count": 355,
+    "replies_count": 24,
+    "reposts_count": 38,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "multi_year",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Crazy growth from TMM 2024 to 2025 and 2026—real proof organizers can learn from mistakes when they listen to runners.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "event_management_comms",
+          "sentiment": "positive",
+          "evidence": "perkembangan 2024 ke 2026 mau dengar masukan"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "facebook",
+    "native_id": "fa_pub_108",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "wati_commuter",
+    "is_official_post": false,
+    "text": "Tolong banget kalau Minggu pagi ada penutupan Jl. Pemuda buat marathon, informasinya juga dipasang di lampu merah dan Google Maps biar pengemudi luar daerah nggak kejebak.",
+    "published_at": "2026-04-26T09:15:00+07:00",
+    "url": "https://facebook.example.com/wati_commuter/fa_pub_108",
+    "likes_count": 214,
+    "replies_count": 29,
+    "reposts_count": 23,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "local_semarang_resident",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Please put Sunday morning Jl. Pemuda marathon closure alerts at traffic lights and on Google Maps so out-of-town drivers aren't trapped.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "semarang_traffic_impact",
+          "sentiment": "negative",
+          "evidence": "pengemudi kejebak di Jl. Pemuda"
+        },
+        {
+          "aspect": "event_management_comms",
+          "sentiment": "negative",
+          "evidence": "pasang info di lampu merah dan Google Maps"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "instagram",
+    "native_id": "in_pub_109",
+    "parent_native_id": "ig_off_2027_save_date",
+    "post_type": "comment",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "krisna_5k",
+    "is_official_post": false,
+    "text": "Dulu ikut 2024 sempat kapok, terus nyoba lagi 2026 ternyata seru banget dan semua WS aman! Bakal daftar lagi 2027.",
+    "published_at": "2026-09-16T08:10:00+07:00",
+    "url": "https://instagram.example.com/krisna_5k/in_pub_109",
+    "likes_count": 186,
+    "replies_count": 13,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "multi_year",
+      "discussed_phase": "registration",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Swore it off in 2024, tried again in 2026 and had a blast with full WS! Definitely registering for 2027.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "hydration_water_stations",
+          "sentiment": "positive",
+          "evidence": "2026 semua WS aman"
+        },
+        {
+          "aspect": "race_atmosphere",
+          "sentiment": "positive",
+          "evidence": "2026 seru bakal daftar 2027"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_110",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "fajar_2024_2",
+    "is_official_post": false,
+    "text": "Bisa-bisanya race 10K di pusat kota tapi arah belokannya cuma dijaga satu cone kecil tanpa petugas, alhasil 30 orang di rombonganku bablas lurus.",
+    "published_at": "2024-05-19T08:20:00+07:00",
+    "url": "https://x.example.com/fajar_2024_2/x_pub_110",
+    "likes_count": 470,
+    "replies_count": 58,
+    "reposts_count": 112,
+    "demo_meta": {
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "discussed_edition": "2024",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "How does a downtown 10K guard a turn with just one tiny cone and no marshal? 30 runners in my pack ran straight past it.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "route_sterilization",
+          "sentiment": "negative",
+          "evidence": "cone kecil tanpa petugas 30 orang bablas"
+        },
+        {
+          "aspect": "marshals_safety_medical",
+          "sentiment": "negative",
+          "evidence": "tanpa petugas di belokan"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "threads",
+    "native_id": "th_pub_111",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "dian_2025_2",
+    "is_official_post": false,
+    "text": "RPC TMM 2025 udah oke tapi antrean penukaran kaos masih agak sempit tempatnya. Overall jauh membaik.",
+    "published_at": "2025-04-12T17:10:00+07:00",
+    "url": "https://threads.example.com/dian_2025_2/th_pub_111",
+    "likes_count": 68,
+    "replies_count": 5,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2025",
+      "discussed_phase": "racepack_collection",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "TMM 2025 RPC was good though the jersey exchange area felt a bit cramped. Overall vastly improved.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "racepack_collection",
+          "sentiment": "positive",
+          "evidence": "RPC oke jauh membaik"
+        },
+        {
+          "aspect": "jersey_medal",
+          "sentiment": "neutral",
+          "evidence": "penukaran kaos tempatnya sempit"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "facebook",
+    "native_id": "fa_pub_112",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "pak_budi_smg",
+    "is_official_post": false,
+    "text": "Sebagai warga dekat Simpang Lima, tahun 2026 agak kebantu karena jam 10.30 jalan sudah dibersihkan petugas sampah dan dibuka normal lagi.",
+    "published_at": "2026-04-27T11:30:00+07:00",
+    "url": "https://facebook.example.com/pak_budi_smg/fa_pub_112",
+    "likes_count": 195,
+    "replies_count": 17,
+    "reposts_count": 12,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "post_race",
+      "stakeholder_role": "local_semarang_resident",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "As a resident near Simpang Lima, 2026 felt much better because streets were swept clean and reopened normally by 10:30.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "semarang_traffic_impact",
+          "sentiment": "positive",
+          "evidence": "jam 10.30 jalan dibuka normal"
+        },
+        {
+          "aspect": "event_management_comms",
+          "sentiment": "positive",
+          "evidence": "dibersihkan petugas sampah"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "instagram",
+    "native_id": "in_pub_113",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "gita_2026_bib",
+    "is_official_post": false,
+    "text": "Suka banget sistem bag drop TMM 2026 yang terpisah per kategori, ambil tas setelah finish cuma nunggu 2 menit!",
+    "published_at": "2026-04-26T13:30:00+07:00",
+    "url": "https://instagram.example.com/gita_2026_bib/in_pub_113",
+    "likes_count": 144,
+    "replies_count": 8,
+    "reposts_count": 2,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2026",
+      "discussed_phase": "race_day",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Loved TMM 2026's category-separated bag drop—post-finish pickup took only 2 minutes!",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "event_management_comms",
+          "sentiment": "positive",
+          "evidence": "sistem bag drop terpisah cuma nunggu 2 menit"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_114",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "andre_2027_buzz",
+    "is_official_post": false,
+    "text": "Warga luar Semarang yang mau daftar TMM 2027 siap-siap pesan hotel dari sekarang biar nggak kehabisan sekitar Simpang Lima.",
+    "published_at": "2026-11-22T12:00:00+07:00",
+    "url": "https://x.example.com/andre_2027_buzz/x_pub_114",
+    "likes_count": 108,
+    "replies_count": 13,
+    "reposts_count": 15,
+    "demo_meta": {
+      "sentiment": "positive",
+      "confidence": 0.93,
+      "discussed_edition": "2027",
+      "discussed_phase": "registration",
+      "stakeholder_role": "runner_participant",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Out-of-town runners eyeing TMM 2027 should book hotels near Simpang Lima early before they sell out.",
+      "is_relevant": true,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": [
+        {
+          "aspect": "race_atmosphere",
+          "sentiment": "positive",
+          "evidence": "siap-siap pesan hotel Simpang Lima"
+        }
+      ]
+    }
+  },
+  {
+    "platform": "x",
+    "native_id": "x_pub_115",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "TMM Semarang",
+    "author_handle": "crypto_bot_99",
+    "is_official_post": false,
+    "text": "TMM token airdrop going live tonight! Join our Telegram channel for free crypto rewards #TMM",
+    "published_at": "2025-03-10T04:00:00+07:00",
+    "url": "https://x.example.com/crypto_bot_99/x_pub_115",
+    "likes_count": 1,
+    "replies_count": 0,
+    "reposts_count": 0,
+    "demo_meta": {
+      "sentiment": "neutral",
+      "confidence": 0.93,
+      "discussed_edition": "unknown",
+      "discussed_phase": "general",
+      "stakeholder_role": "unknown",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "en",
+      "english_translation": "",
+      "is_relevant": false,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": []
+    }
+  },
+  {
+    "platform": "facebook",
+    "native_id": "fa_pub_116",
+    "parent_native_id": null,
+    "post_type": "post",
+    "source_query": "Tugu Muda Marathon",
+    "author_handle": "promo_slot_jasa",
+    "is_official_post": false,
+    "text": "Jasa titip skincare Korea murah meriah open PO Semarang minggu ini, cek bio ya kak!",
+    "published_at": "2026-04-20T13:00:00+07:00",
+    "url": "https://facebook.example.com/promo_slot_jasa/fa_pub_116",
+    "likes_count": 2,
+    "replies_count": 0,
+    "reposts_count": 0,
+    "demo_meta": {
+      "sentiment": "neutral",
+      "confidence": 0.93,
+      "discussed_edition": "unknown",
+      "discussed_phase": "general",
+      "stakeholder_role": "unknown",
+      "is_sarcastic": false,
+      "sarcasm_note": null,
+      "language": "id",
+      "english_translation": "Cheap Korean skincare personal shopper service open for pre-order in Semarang this week!",
+      "is_relevant": false,
+      "summary_reason": "Realistic multi-year TMM public commentary.",
+      "aspects": []
+    }
+  }
+]

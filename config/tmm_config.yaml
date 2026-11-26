@@ -1,0 +1,150 @@
+event:
+  name: "Tugu Muda Marathon"
+  city: "Semarang"
+  province: "Central Java"
+  timezone: "Asia/Jakarta"
+
+editions:
+  "2024":
+    label: "2024 (Inaugural)"
+    race_day: "2024-05-19"
+    categories: ["5K", "10K", "21K"]
+    windows:
+      registration:
+        start: "2023-11-01"
+        end: "2024-05-15"
+      racepack_collection:
+        start: "2024-05-16"
+        end: "2024-05-18"
+      race_day:
+        start: "2024-05-19"
+        end: "2024-05-19"
+      post_race:
+        start: "2024-05-20"
+        end: "2024-07-31"
+  "2025":
+    label: "2025 (2nd Edition)"
+    race_day: "2025-04-13"
+    categories: ["5K", "10K", "21K"]
+    windows:
+      registration:
+        start: "2024-08-01"
+        end: "2025-04-09"
+      racepack_collection:
+        start: "2025-04-10"
+        end: "2025-04-12"
+      race_day:
+        start: "2025-04-13"
+        end: "2025-04-13"
+      post_race:
+        start: "2025-04-14"
+        end: "2025-07-31"
+  "2026":
+    label: "2026 (Full Marathon Expansion)"
+    race_day: "2026-04-26"
+    categories: ["5K", "10K", "21K", "42K"]
+    windows:
+      registration:
+        start: "2025-08-01"
+        end: "2026-04-22"
+      racepack_collection:
+        start: "2026-04-23"
+        end: "2026-04-25"
+      race_day:
+        start: "2026-04-26"
+        end: "2026-04-26"
+      post_race:
+        start: "2026-04-27"
+        end: "2026-07-31"
+  "2027":
+    label: "2027 (Early Buzz & Registration)"
+    race_day: "2027-04-25"
+    categories: ["5K", "10K", "21K", "42K"]
+    windows:
+      registration:
+        start: "2026-08-01"
+        end: "2027-04-21"
+      racepack_collection:
+        start: "2027-04-22"
+        end: "2027-04-24"
+      race_day:
+        start: "2027-04-25"
+        end: "2027-04-25"
+      post_race:
+        start: "2027-04-26"
+        end: "2027-07-31"
+
+platforms:
+  official_handles:
+    instagram: ["tugumudamarathon"]
+    threads: []
+    x: ["tugumudamarathon"]
+    facebook: []
+  facebook_groups: []
+  search_keywords:
+    - "Tugu Muda Marathon"
+    - "#TuguMudaMarathon"
+    - "#TMM2024"
+    - "#TMM2025"
+    - "#TMM2026"
+    - "#TMM2027"
+    - "TMM Semarang"
+
+aspects:
+  registration_website:
+    label: "Registration & Website"
+    description: "Registration flow, ticket war, website uptime, payment gateway, confirmation email, slot availability, and pricing complaints."
+    cues: ["daftar", "registrasi", "web down", "server error", "slot", "war tiket", "pembayaran", "email konfirmasi", "harga", "early bird"]
+  racepack_collection:
+    label: "Racepack Collection (RPC)"
+    description: "Racepack pickup queue, venue crowd control, ID verification, schedule, and collection logistics."
+    cues: ["RPC", "racepack", "ambil jersey", "antri", "antrean", "pengambilan race pack", "jadwal RPC", "desak-desakan"]
+  jersey_medal:
+    label: "Jersey & Finisher Medal"
+    description: "Jersey sizing, fabric quality, design, finisher medal aesthetics, finisher tee, and race kit contents."
+    cues: ["jersey", "kaos", "medali", "medal", "finisher", "desain", "bahan", "size", "ukuran", "goodie bag"]
+  route_sterilization:
+    label: "Route & Road Sterilization"
+    description: "Course signage, distance accuracy, road closure quality for runners, traffic intrusion on course, elevation/loop, and turns."
+    cues: ["rute", "steril", "sterilisasi", "nyasar", "arah", "marka", "penunjuk jalan", "KM", "putaran", "motor masuk", "mobil nyelonong"]
+  hydration_water_stations:
+    label: "Hydration & Water Stations"
+    description: "Availability of water, isotonic drinks, ice/sponges, bananas/fuel at Water Stations (WS), cup supply, and spacing."
+    cues: ["WS", "water station", "air minum", "isotonik", "pisang", "nutrisi", "habis", "kering", "kehausan", "es batu", "spons"]
+  marshals_safety_medical:
+    label: "Marshals, Safety & Medical"
+    description: "Course marshals, police/Dishub presence, ambulance/medic response, cut-off time (COT) enforcement, and runner safety."
+    cues: ["marshal", "panitia lapangan", "medis", "ambulans", "kram", "pingsan", "keamanan", "polisi", "COT", "cut off", "sweeper"]
+  semarang_traffic_impact:
+    label: "Semarang Traffic & Local Impact"
+    description: "City traffic congestion, road closures, detours, Car Free Day overlap, impact on Semarang commuters and residents."
+    cues: ["macet", "tutup jalan", "pengalihan arus", "Simpang Lima", "Pandanaran", "Tugu Muda", "warga Semarang", "terjebak macet", "CFD", "klakson"]
+  event_management_comms:
+    label: "Event Management & Comms"
+    description: "Organizer responsiveness, official announcements, apologies, refunds, schedule delays, timing chips, and photo/results delivery."
+    cues: ["panitia", "EO", "klarifikasi", "minta maaf", "informasi", "respon admin", "delay", "timing", "hasil lomba", "foto lari", "refund"]
+  race_atmosphere:
+    label: "Race Atmosphere & Experience"
+    description: "Start/finish vibe, cheering zones, music/entertainment, Semarang city scenery, weather/heat, community spirit, and overall enjoyment."
+    cues: ["seru", "pecah", "cheering", "suasana", "semangat", "panas", "Semarang", "pemandangan", "kota lama", "Lawang Sewu", "vibes", "PB"]
+
+scraper:
+  profiles_dir: ".browser_profiles"
+  min_delay_seconds: 4.5
+  max_delay_seconds: 9.0
+  max_scrolls_per_query: 15
+  max_comments_per_post: 40
+  checkpoint_every: 10
+  headless_default: false
+
+gemini:
+  model: "gemini-2.5-flash"
+  batch_size: 12
+  max_concurrency: 4
+  requests_per_minute: 120
+  temperature: 0.1
+  max_retries: 4
+  prompt_version: "v1.0"
+  # Approximate USD per 1M tokens for dry-run cost estimation (verify against current Google AI pricing)
+  input_cost_per_1m_usd: 0.30
+  output_cost_per_1m_usd: 2.50

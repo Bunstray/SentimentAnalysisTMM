@@ -1,0 +1,94 @@
+{% if dataset_kind == "demo" %}
+> [!WARNING]
+> **DEMO DATA NOTICE:** Generated from sample demonstration fixtures (`{{ db_path }}`), not live scraped production data.
+
+{% endif %}
+# Tugu Muda Marathon — Multi-Year Sentiment Analysis Report
+
+- **Platforms:** Instagram, Threads, X (Twitter), Facebook
+- **Editions:** 2024 – 2027 (Registration → Racepack Collection → Race Day → Post-Race)
+- **Attribution Mode:** `{{ attribution_mode }}`
+- **Generated At:** {{ generated_at }}
+- **Official Post Hygiene:** Strictly excluded **{{ kpis.official_posts_excluded }}** official organizer posts from public sentiment metrics (retained only as comment context).
+
+---
+
+## Executive KPI Summary
+
+| Metric | Value |
+| --- | --- |
+| Public Posts & Comments Analyzed | {{ "{:,}".format(kpis.total_public_posts) }} |
+| Official Organizer Posts Excluded | {{ kpis.official_posts_excluded }} |
+| Irrelevant Noise Filtered | {{ kpis.irrelevant_excluded }} |
+| Sentiment Split (Pos / Neu / Neg) | {{ kpis.positive_pct }}% / {{ kpis.neutral_pct }}% / {{ kpis.negative_pct }}% |
+| Net Sentiment (%Pos − %Neg) | {{ "%+.1f"|format(kpis.net_sentiment) }} |
+| Engagement-Weighted Net Sentiment | {{ "%+.1f"|format(kpis.weighted_net_sentiment) }} |
+| Sarcasm / Irony Rate | {{ kpis.sarcasm_rate_pct }}% ({{ kpis.sarcastic_count }} posts) |
+
+### Key Findings
+{% for item in findings %}
+- {{ item }}
+{% endfor %}
+
+---
+
+## 1. Multi-Year Sentiment Evolution
+
+![Edition Sentiment Trend](./charts/edition_sentiment_trend.png)
+
+| Edition | Posts | Positive % | Neutral % | Negative % | Net Sentiment | YoY Delta | Sarcasm % |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+{% for row in edition_rows %}| **{{ row.edition }}** | {{ row.total }} | {{ row.positive_pct }}% | {{ row.neutral_pct }}% | {{ row.negative_pct }}% | {{ "%+.1f"|format(row.net_sentiment) }} | {{ "%+.1f"|format(row.yoy_net_delta) if row.yoy_net_delta == row.yoy_net_delta else "—" }} | {{ row.sarcasm_rate_pct }}% |
+{% endfor %}
+
+---
+
+## 2. Lifecycle Phase Heatmap
+
+![Lifecycle Phase Heatmap](./charts/lifecycle_phase_heatmap.png)
+
+---
+
+## 3. 9-Aspect Performance & Evolution
+
+![Aspect Net Sentiment Heatmap](./charts/aspect_net_sentiment_by_edition.png)
+
+| Aspect | Mentions | Positive | Neutral | Negative | Net Sentiment |
+| --- | ---: | ---: | ---: | ---: | ---: |
+{% for row in aspect_rows %}| **{{ row.aspect_label }}** | {{ row.mentions }} | {{ row.positive }} ({{ row.positive_pct }}%) | {{ row.neutral }} | {{ row.negative }} ({{ row.negative_pct }}%) | {{ "%+.1f"|format(row.net_sentiment) }} |
+{% endfor %}
+
+---
+
+## 4. Platform Comparison
+
+![Platform Comparison](./charts/platform_comparison.png)
+
+| Platform | Posts | Positive % | Neutral % | Negative % | Net Sentiment | Weighted Net | Sarcasm % |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+{% for row in platform_rows %}| **{{ row.platform_label }}** | {{ row.total }} | {{ row.positive_pct }}% | {{ row.neutral_pct }}% | {{ row.negative_pct }}% | {{ "%+.1f"|format(row.net_sentiment) }} | {{ "%+.1f"|format(row.weighted_net_sentiment) }} | {{ row.sarcasm_rate_pct }}% |
+{% endfor %}
+
+---
+
+## 5. Stakeholder Roles & Sarcasm Spotlight
+
+![Stakeholder Sentiment](./charts/stakeholder_sentiment.png)
+
+![Sarcasm Breakdown](./charts/sarcasm_by_edition_platform.png)
+
+---
+
+## 6. Representative Public Quotes (Original + English Translation)
+{% for section_title, quote_list in quote_sections %}
+
+### {{ section_title }}
+{% if not quote_list %}
+_No matching quotes available._
+{% else %}{% for q in quote_list %}
+- **[{{ q.sentiment|upper }}{% if q.is_sarcastic %} · SARCASTIC{% endif %}]** `{{ q.platform }}` · `@{{ q.author_handle }}` · Edition **{{ q.edition }}** ({{ q.phase }}) · _{{ q.stakeholder_role }}_ · ♥ {{ q.likes_count }}
+  - **Original:** "{{ q.text }}"
+{% if q.english_translation %}  - **English:** {{ q.english_translation }}
+{% endif %}{% if q.sarcasm_note %}  - **Sarcasm Note:** {{ q.sarcasm_note }}
+{% endif %}{% if q.parent_text %}  - **Parent Context:** "{{ q.parent_text[:180] }}"
+{% endif %}{% endfor %}{% endif %}{% endfor %}

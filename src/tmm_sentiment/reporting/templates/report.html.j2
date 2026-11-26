@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tugu Muda Marathon — Multi-Year Sentiment Analysis Report</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --pos: #16a34a;
+      --neu: #64748b;
+      --neg: #dc2626;
+      --accent: #1d4ed8;
+      --warn-bg: #fef3c7;
+      --warn-border: #d97706;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    .demo-banner {
+      background: var(--warn-bg);
+      border: 2px solid var(--warn-border);
+      color: #78350f;
+      padding: 14px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      margin-bottom: 22px;
+    }
+    header {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      color: #ffffff;
+      padding: 28px 30px;
+      border-radius: 14px;
+      margin-bottom: 24px;
+    }
+    header h1 { margin: 0 0 8px; font-size: 1.85rem; }
+    header p { margin: 4px 0; color: #cbd5e1; font-size: 0.95rem; }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .kpi-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .kpi-label { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .kpi-value { font-size: 1.65rem; font-weight: 700; margin-top: 6px; }
+    .kpi-sub { font-size: 0.82rem; color: var(--muted); margin-top: 4px; }
+    .section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 22px;
+    }
+    .section h2 { margin: 0 0 14px; font-size: 1.28rem; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    .findings li { margin-bottom: 8px; }
+    .chart-box { text-align: center; margin: 14px 0 6px; }
+    .chart-box img { max-width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--border); }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 0.9rem; }
+    th, td { padding: 9px 10px; border-bottom: 1px solid var(--border); text-align: left; }
+    th { background: #f1f5f9; font-weight: 600; color: #334155; }
+    .quote-card {
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-bottom: 12px;
+      background: #fcfdff;
+    }
+    .quote-card.positive { border-left-color: var(--pos); }
+    .quote-card.negative { border-left-color: var(--neg); }
+    .quote-meta { font-size: 0.82rem; color: var(--muted); margin-bottom: 6px; }
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      background: #e2e8f0;
+      color: #1e293b;
+      margin-right: 6px;
+    }
+    .badge.positive { background: #dcfce7; color: #166534; }
+    .badge.negative { background: #fee2e2; color: #991b1b; }
+    .badge.neutral { background: #e2e8f0; color: #334155; }
+    .badge.sarcasm { background: #fef3c7; color: #92400e; }
+    .quote-orig { font-size: 1rem; font-weight: 500; margin: 6px 0; }
+    .quote-trans { font-size: 0.9rem; color: #334155; background: #f1f5f9; padding: 8px 10px; border-radius: 6px; margin-top: 6px; }
+    .quote-parent { font-size: 0.82rem; color: var(--muted); margin-top: 6px; font-style: italic; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    {% if dataset_kind == "demo" %}
+    <div class="demo-banner">
+      DEMO DATA NOTICE: This report was generated from sample demonstration fixtures (<code>{{ db_path }}</code>), not live scraped production data.
+    </div>
+    {% endif %}
+
+    <header>
+      <h1>Tugu Muda Marathon — Multi-Year Sentiment Analysis</h1>
+      <p>Platforms: Instagram · Threads · X (Twitter) · Facebook | Editions: 2024 – 2027 | Attribution: {{ attribution_mode|title }}</p>
+      <p>Generated at {{ generated_at }} | Public posts strictly exclude {{ kpis.official_posts_excluded }} official organizer posts (retained only as comment parent context).</p>
+    </header>
+
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-label">Public Posts Analyzed</div>
+        <div class="kpi-value">{{ "{:,}".format(kpis.total_public_posts) }}</div>
+        <div class="kpi-sub">Excluded official: {{ kpis.official_posts_excluded }} | Irrelevant: {{ kpis.irrelevant_excluded }}</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Positive / Neutral / Negative</div>
+        <div class="kpi-value">{{ kpis.positive_pct }}% / {{ kpis.neutral_pct }}% / {{ kpis.negative_pct }}%</div>
+        <div class="kpi-sub">{{ kpis.positive_count }} pos · {{ kpis.neutral_count }} neu · {{ kpis.negative_count }} neg</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Net Sentiment Score</div>
+        <div class="kpi-value">{{ "%+.1f"|format(kpis.net_sentiment) }}</div>
+        <div class="kpi-sub">Engagement-weighted: {{ "%+.1f"|format(kpis.weighted_net_sentiment) }}</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Sarcasm / Irony Rate</div>
+        <div class="kpi-value">{{ kpis.sarcasm_rate_pct }}%</div>
+        <div class="kpi-sub">{{ kpis.sarcastic_count }} ironic posts detected</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Executive Key Findings</h2>
+      <ul class="findings">
+        {% for item in findings %}
+        <li>{{ item }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>1. Multi-Year Sentiment Evolution (2024 – 2027)</h2>
+      <div class="chart-box">
+        <img src="{{ charts_b64.edition_sentiment_trend }}" alt="Edition Sentiment Trend" />
+      </div>
+      <table>
+        <thead>
+          <tr><th>Edition</th><th>Posts</th><th>Positive %</th><th>Neutral %</th><th>Negative %</th><th>Net Sentiment</th><th>YoY Delta</th><th>Sarcasm %</th></tr>
+        </thead>
+        <tbody>
+          {% for row in edition_rows %}
+          <tr>
+            <td><strong>{{ row.edition }}</strong></td>
+            <td>{{ row.total }}</td>
+            <td>{{ row.positive_pct }}%</td>
+            <td>{{ row.neutral_pct }}%</td>
+            <td>{{ row.negative_pct }}%</td>
+            <td>{{ "%+.1f"|format(row.net_sentiment) }}</td>
+            <td>{{ "%+.1f"|format(row.yoy_net_delta) if row.yoy_net_delta == row.yoy_net_delta else "—" }}</td>
+            <td>{{ row.sarcasm_rate_pct }}%</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="section">
+      <h2>2. Lifecycle Phase Breakdown (Registration → RPC → Race Day → Post-Race)</h2>
+      <div class="chart-box">
+        <img src="{{ charts_b64.lifecycle_phase_heatmap }}" alt="Lifecycle Phase Heatmap" />
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>3. Aspect-Based Sentiment Analysis (9 Marathon Aspects)</h2>
+      <div class="chart-box">
+        <img src="{{ charts_b64.aspect_net_sentiment_by_edition }}" alt="Aspect Heatmap" />
+      </div>
+      <table>
+        <thead>
+          <tr><th>Aspect</th><th>Mentions</th><th>Positive</th><th>Neutral</th><th>Negative</th><th>Net Sentiment</th></tr>
+        </thead>
+        <tbody>
+          {% for row in aspect_rows %}
+          <tr>
+            <td><strong>{{ row.aspect_label }}</strong></td>
+            <td>{{ row.mentions }}</td>
+            <td>{{ row.positive }} ({{ row.positive_pct }}%)</td>
+            <td>{{ row.neutral }}</td>
+            <td>{{ row.negative }} ({{ row.negative_pct }}%)</td>
+            <td>{{ "%+.1f"|format(row.net_sentiment) }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="section">
+      <h2>4. Platform Comparison (Instagram, Threads, X, Facebook)</h2>
+      <div class="chart-box">
+        <img src="{{ charts_b64.platform_comparison }}" alt="Platform Comparison" />
+      </div>
+      <table>
+        <thead>
+          <tr><th>Platform</th><th>Posts</th><th>Positive %</th><th>Neutral %</th><th>Negative %</th><th>Net Sentiment</th><th>Weighted Net</th><th>Sarcasm %</th></tr>
+        </thead>
+        <tbody>
+          {% for row in platform_rows %}
+          <tr>
+            <td><strong>{{ row.platform_label }}</strong></td>
+            <td>{{ row.total }}</td>
+            <td>{{ row.positive_pct }}%</td>
+            <td>{{ row.neutral_pct }}%</td>
+            <td>{{ row.negative_pct }}%</td>
+            <td>{{ "%+.1f"|format(row.net_sentiment) }}</td>
+            <td>{{ "%+.1f"|format(row.weighted_net_sentiment) }}</td>
+            <td>{{ row.sarcasm_rate_pct }}%</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="section">
+      <h2>5. Stakeholder Roles &amp; Sarcasm Detection</h2>
+      <div class="chart-box">
+        <img src="{{ charts_b64.stakeholder_sentiment }}" alt="Stakeholder Sentiment" />
+      </div>
+      <div class="chart-box">
+        <img src="{{ charts_b64.sarcasm_by_edition_platform }}" alt="Sarcasm Breakdown" />
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>6. Representative Voices (Original Quotes + English Translations)</h2>
+      {% for section_title, quote_list in quote_sections %}
+        <h3>{{ section_title }}</h3>
+        {% if not quote_list %}
+          <p>No matching quotes available.</p>
+        {% else %}
+          {% for q in quote_list %}
+          <div class="quote-card {{ q.sentiment }}">
+            <div class="quote-meta">
+              <span class="badge {{ q.sentiment }}">{{ q.sentiment|upper }}</span>
+              {% if q.is_sarcastic %}<span class="badge sarcasm">SARCASTIC / IRONIC</span>{% endif %}
+              <strong>{{ q.platform }}</strong> · @{{ q.author_handle }} · Edition {{ q.edition }} ({{ q.phase }}) · {{ q.stakeholder_role }} · ♥ {{ q.likes_count }}
+            </div>
+            <div class="quote-orig">“{{ q.text }}”</div>
+            {% if q.english_translation %}
+            <div class="quote-trans"><strong>English Translation:</strong> {{ q.english_translation }}</div>
+            {% endif %}
+            {% if q.sarcasm_note %}
+            <div class="quote-trans"><strong>Sarcasm Note:</strong> {{ q.sarcasm_note }}</div>
+            {% endif %}
+            {% if q.parent_text %}
+            <div class="quote-parent">Replying to official/parent post: “{{ q.parent_text[:180] }}”</div>
+            {% endif %}
+          </div>
+          {% endfor %}
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+</body>
+</html>

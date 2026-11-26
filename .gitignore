@@ -1,0 +1,47 @@
+# Virtual environments & secrets
+.venv/
+.env
+.env.*
+!.env.example
+*.env.local
+*.pem
+*.key
+*.secret
+secrets.*
+*credentials*.json
+
+# Databases & scraped/imported raw data
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/*.sqlite*
+data/*.csv
+data/*.xlsx
+data/*.xls
+data/*.json
+data/*.jsonl
+data/raw/
+
+# Browser session profiles (contain personal cookies!)
+.browser_profiles/
+
+# Generated reports & charts
+reports/
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
